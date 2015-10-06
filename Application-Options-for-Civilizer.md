@@ -1,0 +1,24 @@
+_**"app-options.properties"**_ file (which is located under the [Private Home Directory](Private-Home-Directory) contains application options to control various application behaviors.
+
+###### civilizer.db_file_prefix
+- A path to your database file.
+- The default value : _database/civilizer_.
+ - So the database file will be automatically created to _**"[path to your Private Home Directory]/database/civilizer.h2.db"**_ by default.
+- It's OK that you copy this database file to other machines or a cloud file system for backups or sharing it with your other devices.
+- Note that Civilizer only communicates to a single database file after it starts running.
+- So managing multiple different database files will become tricky (and not so recommended). 
+ - To switch to another database file, you need to switch this option to point to that location and restart Civilizer.
+
+###### civilizer.file_box_home
+- A path to [File Box](File-Box) storage.
+- The default value : _files_.
+ - So the File Box directory will be automatically created to _**"[path to your Private Home Directory]/files"**_ by default.
+
+###### civilizer.items_per_page
+- The maximum number of Fragments that a single page of a single Panel can present.
+- The default value : 10.
+- Increasing this value will retrieve more Fragments at a time, but your browser will consume more memory to render and manage them.
+
+###### civilizer.locale
+- Specifies your locale parameter.
+- **This option is yet to be supported.**
