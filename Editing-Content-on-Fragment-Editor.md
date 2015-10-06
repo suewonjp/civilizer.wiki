@@ -1,0 +1,73 @@
+#### Toolbar Menu Basics
+- Toolbar Menus are provided to help users do the following and others:
+ - styling the text
+   - Heading, Bold, Italic, Strike-through, Underline, Colorizing.
+ - structuring the text
+   - Unordered list(Bulleted list), Ordered list(Numeric list)
+   - Quoting
+   - Line indenting/outdenting
+ - Adding links to images/web pages/Fragments.
+- You need to first **select text (or multiple lines of text)** before executing the menus.
+- Each menu corresponds to one of Markdown commands or Civilizer Custom Markup commands.
+ - So alternatively, you can type the underling commands directly without using toolbar menus and sometimes it is more faster.
+- Also most of the menus have their own shortcut keys assigned.
+ - When you hover on each menu, a simple tooltip message will appear to let you know which shortcut key sequence it is assigned to.
+
+* * *
+#### Advanced Functionalities
+- **_Line Indenting/Outdenting_**
+ - Indenting or outdenting lines by a single space can be done clicking each corresponding buttons on the toolbar.
+ - Also you can indent/outdent lines by 4 spaces using the TAB/SHIFT key press:
+    - Indent by 4 spaces : press the _**Tab**_ key
+    - Outdent by 4 spaces : press the _**Shift + Tab**_ key
+    - These functions are not associated with any toolbar menu.
+    - These functions are useful if you want preformat multiple lines at once.
+- **_Text Colorizing_**
+ - By Colorizing some of your text, you can make it more distinguishable than just styling it with bold or italic.
+ - Drop down menus for colorizing can appear by hovering on the toolbar menu located on the far right. ( an icon of a small triangle )
+ - First select the text ( or multiple lines ) you want to colorize, and then click one of the menu.
+ - No shortcut keys are associated with the menus.
+ - This function is provided via one of Civilizer Custom Markup commands .
+   - Markdown doesn't provide any native syntax for styling of colorizing.
+- **Vertical Line Moving**
+ - By pressing _**Shift + Up/Down**_, you can vertically move a line under the caret upward or downward.
+ - Also by pressing the same key combination after selecting multiple lines, you can vertically move those lines upward or downward.
+- **Duplicating Lines**
+ - By pressing _**Control + Shift + Up/Down**_, you can duplicate a line under the caret.
+ - Also by pressing the same key combination after selecting multiple lines, you can duplicate those lines.  
+- **Folding**
+ - Folding can make some block of your content togglable, which means you can make it show/hide by clicking a button or title attached to it.
+ - You can fold some block of your content as the following instruction: 
+   1. Select multiple lines of text you want to fold.
+   1. Click the toolbar menu (a plus symbol inside a square).
+   1. A simple dialog will ask you a title of the fold.
+      - _The title is optional_.
+      - The default : ... ( just 3 periods )
+   1. Click OK.
+- **_A Link to an image or web page_**
+ - Full URLs to any web page will become clickable automatically.
+   - Any text starting with `http://` or `https://` will be recognized as a link to a web page.
+     - e.g. just typing `http://www.google.com` will be rendered as a clickable link. 
+     - To prevent a specific URL from being clickable, do either of the following:
+       - Wrap the URL text with Markdown literal syntax (`` `...` ``). 
+       - Or select the URL text and click the toolbar menu of **"Code"** (a book icon)
+  - Any link to any of the following image file types will be rendered as the image itself automatically.
+     - _**PNG, JPG, GIF, BMP, ICO**_
+     - The image type will be identified by the file extension.
+     - Any image URL with no file extension or neither of the above won't get rendered as image and will get rendered simply as a clickable URL.
+       - In this case, use the Markdown image link syntax.
+- **_A Link to a Fragment_**
+ - Click the toolbar menu
+- **_A Link to a File_**
+ - When you have some files stored in your [File Box](File-Box), you can insert links to them.
+ - Refer to the section of **Inserting a link to a File into a Fragment** on [Basic Operations for File Box](Basic-Operations-for-File-Box).
+- **_A Link to a Tag_**
+ - You can add a link to a Tag by the similar way you add a link to a file. 
+   1. Grab the target Tag in the Tag Palette with your mouse.
+   1. Drag and drop it to the content textarea in Fragment Editor.
+   1. A custom markup text will be generated at the place where the caret was located.
+   1. After saving the Fragment, you can see a link to the Tag generated.
+
+* * *
+#### Limitations
+- No current support for redo/undo
