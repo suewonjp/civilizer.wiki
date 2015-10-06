@@ -7,11 +7,11 @@ The main purposes of Panels are :
 
 Civilizer has a maximum of 3 Panels (it shows only one by default).
 
-For instance, you can manage a maximum of 3 categories of Fragments simultaneously as follows:
+> For instance, you can manage a maximum of 3 categories of Fragments simultaneously as follows:
 
-1. On Panel 0, you can view or edit Fragments from a specific search phrase.
-1. On Panel 1, you can view other related Fragments for a reference purpose.
-1. On Panel 2, you can view results from another related search phrase.
+> 1. On Panel 0, you can view or edit Fragments from a specific search phrase.
+> 1. On Panel 1, you can view other related Fragments for a reference purpose.
+> 1. On Panel 2, you can view results from another related search phrase.
 
 Clicking each Panel Toggle Button on the header will toggle each Panel.
 
