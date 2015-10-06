@@ -19,7 +19,7 @@ Civilizer Documentations (Under Construction!)
 
 ##### More Advanced How-To:
 -  [Editing Content on Fragment Editor](Editing-Content-on-Fragment-Editor)
--  Civilizer Search Operators 
+-  [Civilizer Search Operators ](Civilizer-Search-Operators )
 -  Civilizer Custom Markup Commands 
 -  [Application Options for Civilizer](Application-Options-for-Civilizer)
 -  [Importing/Exporting Data to/from Civilizer](Importing-Exporting-Data-to-from-Civilizer) 
