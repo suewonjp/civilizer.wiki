@@ -1,0 +1,13 @@
+The _**Private Home Directory**_ is where Civilizer keeps various application related or user related data/parameters.
+
+By default, Civilizer will create a PHD to _**"~/.civilizer"**_
+> **"~"** denotes your home directory.
+
+Alternatively, you can switch to a different PHD by providing one as an application parameter.
+
+The most important file the PHD keeps is _**"app-options.properties"**_.  
+This file contains:
+- A path to your database file.
+- A path to the [File Box](File-Box) storage.
+- A user locale.
+- And other optional parameters.
