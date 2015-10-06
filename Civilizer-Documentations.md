@@ -6,8 +6,8 @@ Civilizer Documentations (Under Construction!)
 - [Tags on Civilizer](Tag)
 - [File Box](File-Box)
 - [Panels on Civilizer](Panels)
-- Searching Fragments on Civilizer
-- Private Home Directory for Civilizer
+- [Searching Fragments on Civilizer](Search)
+- [Private Home Directory for Civilizer](Private-Home-Directory)
 
 ##### Basic How-To:
 - Basic Operations for Fragments
