@@ -50,11 +50,11 @@ Text inside [ ] denotes name of the command and the command will apply to any co
 - **Inline HTML Commands**
  - Markdown basically accepts any HTML tags, however, Civilizer is blocking this feature for various reasons.
  - Civilizer provides Inline HTML Commands as follow and they will let the browser interpret HTML code inside them.
-     - For inserting **inline element ( such as `<span>` )** HTMLs (double curly braces) : &#123;&#123;[html] ... HTML ... &#125;&#125;
-     - For inserting **block element ( such as `<div>` )** HTMLs (triple curly braces) : &#123;&#123;&#123;[html] ... HTML ... &#125;&#125;&#125;
+     - For inserting **inline element (such as `<span>`)** HTMLs (double curly braces) : &#123;&#123;[html] ... HTML ... &#125;&#125;
+     - For inserting **block element (such as `<div>`)** HTMLs (triple curly braces) : &#123;&#123;&#123;[html] ... HTML ... &#125;&#125;&#125;
  - Alternatively, select your target HTML code and press the corresponding toolbar menu in the Fragment Editor.
 
 > Sometimes ill-formed HTML code (such as with inconsistent opening and closing tags) might get your browser render very ugly page layout (or nothing at all) so please, be careful.  
 > When you copy and paste some external source's HTML code inside Inline HTML Commands, review the HTML very carefully and  remove any Javascript code from the HTML.   
 > Also note that Civilizer will silently ignore any of the following HTML tags even they are placed inside Inline HTML Commands.  
-- <html>, <head>, <body>, <link>, <script>  
+- `<html>, <head>, <body>, <link>, <script>`  
