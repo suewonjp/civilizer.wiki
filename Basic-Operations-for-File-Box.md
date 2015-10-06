@@ -1,0 +1,43 @@
+###### Uploading a File
+1. Right click anywhere on the empty space in File Box.
+1. Click _**Upload File**_ from the context menu.
+1. The **Upload Dialog** will appear.
+1. Select the destination folder where your file will be placed in File Box.
+1. Click _**Choose**_ button.
+ - This will bring up the file upload dialog of your browser.
+ - Choose the file you'd like to upload and confirm it.
+ - Then **OK** button will appear at the bottom with some _shake animation_.
+1. Click the OK button.
+
+###### Inserting a link to a File into a Fragment
+This operation can be performed with a simple **Drag & Drop**.
+The Fragment that you want to have a link to a file needs to be in edit mode.
+
+1. Open [Fragment Editor](Fragment-Editor) to edit the Fragment that you want to have a link to a file.
+1. Grab the target file in File Box with your mouse.
+1. Drag and drop it to the content textarea in Fragment Editor.
+1. A Civilizer Custom Markup Command will be generated at the place where the caret was located.
+1. After saving the Fragment, you can see a link to the file generated.
+1. What will happen by clicking the link depends on:
+  - the type of file.
+  - behavior of your browser specified for that type of file. (mostly downloading)
+* * *
+###### Renaming a File/Folder
+1. Right click on the file/folder you'd like to rename.
+1. A dialog appears.
+1. Rename it.
+1. Click OK.
+
+###### Moving a File/Folder
+1. Right click on the file/folder you'd like to move.
+1. A Move Dialog appears.
+1. Select the destination folder.
+  - When moving a folder, You can't move it to certain destinations in a logical sense.
+    - Such as to a folder which is the moving folder's sub folder. 
+    - In such cases, a warning message will appear and you won't be able to proceed.
+  - When moving a folder, all of its sub folders and files will be moved.
+1. Click OK.
+
+###### Deleting a File/Folder
+1. Right click on the file/folder you'd like to delete.
+1. Click OK on the confirm dialog.
