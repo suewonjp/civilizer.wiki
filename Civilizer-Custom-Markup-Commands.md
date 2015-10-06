@@ -13,15 +13,15 @@ Text inside [ ] denotes name of the command and the command will apply to any co
  - These commands can be used to colorize any text inside it.
  - In [Fragment Editor](Fragment-Editor), when you hover on the toolbar menu located on the far right, a colorful drop down menu will appear.
    - Just clicking one of them is equivalent to manually typing a corresponding command (illustrated below).
- - Currently, each command is:
-   - &#123;&#123;[clr-c] ... &#125;&#125; Cyan color
-   - &#123;&#123;[clr-b] ... &#125;&#125; Blue color
-   - &#123;&#123;[clr-r] ... &#125;&#125; Red color
-   - &#123;&#123;[clr-g] ... &#125;&#125; Green color
-   - &#123;&#123;[clr-y] ... &#125;&#125; Yellow color
-   - &#123;&#123;[clr-m] ... &#125;&#125; Magenta color
-   - &#123;&#123;[clr-v] ... &#125;&#125; Violet color
-   - &#123;&#123;[clr-br] ... &#125;&#125; Brown color
+ - Currently, each command is:  
+     - &#123;&#123;[clr-c] ... &#125;&#125; Cyan color
+     - &#123;&#123;[clr-b] ... &#125;&#125; Blue color
+     - &#123;&#123;[clr-r] ... &#125;&#125; Red color
+     - &#123;&#123;[clr-g] ... &#125;&#125; Green color
+     - &#123;&#123;[clr-y] ... &#125;&#125; Yellow color
+     - &#123;&#123;[clr-m] ... &#125;&#125; Magenta color
+     - &#123;&#123;[clr-v] ... &#125;&#125; Violet color
+     - &#123;&#123;[clr-br] ... &#125;&#125; Brown color
 - **Line Styling Commands**
  - **Strike-through**
    - &#123;&#123;[st] ... &#125;&#125;
@@ -29,8 +29,8 @@ Text inside [ ] denotes name of the command and the command will apply to any co
    - &#123;&#123;[usb] ... &#125;&#125;
 - **Linking Commands**
  - **Link to a Fragment**
-   - &#123;&#123;[frgm] Fragment-ID ... &#125;&#125;
-   - This command can be inserted via the toolbar menu in the Fragment Editor.
+     - &#123;&#123;[frgm] Fragment-ID ... &#125;&#125;
+     - This command can be inserted via the toolbar menu in the Fragment Editor.
  - **Link to a Tag**
     - &#123;&#123;[tag] Tag-ID ... &#125;&#125;
     - Manually typing this command doesn't make sense.
@@ -40,18 +40,18 @@ Text inside [ ] denotes name of the command and the command will apply to any co
     - &#123;&#123;[file] File-ID ... &#125;&#125;
     - Manually typing this command doesn't make sense.
     - You should use a dedicated **Drag & Drop** functionality to insert the command.
-      - Refer to the section of **Inserting a link to a File into a Fragment** on {{[frgm]21 this Fragment }}.
+      - Refer to the section of **Inserting a link to a File into a Fragment** on [Basic Operations For File Box](Basic-Operations-for-File-Box).
 - **Embedding Command**
  - &#123;&#123;[frgm-embed] Fragment-ID ... &#125;&#125;
  - This command embeds the content of the Fragment denoted by the ID.
  - Currently, no UI is provided for the command.
- - {{[clr-r] Don't embed a Fragment into the same Fragment (recursively)!!! }} 
+ - **Don't embed a Fragment into the same Fragment (recursively)!!!** 
    - The resulting behavior is undefined but possibly will crash your browser or make it not responding.
 - **Inline HTML Commands**
  - Markdown basically accepts any HTML tags, however, Civilizer is blocking this feature for various reasons.
  - Civilizer provides Inline HTML Commands as follow and they will let the browser interpret HTML code inside them.
-   - For inserting **inline element ( such as <span> )** HTMLs (double curly braces) : &#123;&#123;[html] ... HTML ... &#125;&#125;
-   - For inserting **block element ( such as <div> ) ** HTMLs (triple curly braces) : &#123;&#123;&#123;[html] ... HTML ... &#125;&#125;&#125;
+     - For inserting **inline element ( such as `<span>` )** HTMLs (double curly braces) : &#123;&#123;[html] ... HTML ... &#125;&#125;
+     - For inserting **block element ( such as `<div>` )** HTMLs (triple curly braces) : &#123;&#123;&#123;[html] ... HTML ... &#125;&#125;&#125;
  - Alternatively, select your target HTML code and press the corresponding toolbar menu in the Fragment Editor.
 
 > Sometimes ill-formed HTML code (such as with inconsistent opening and closing tags) might get your browser render very ugly page layout (or nothing at all) so please, be careful.  
