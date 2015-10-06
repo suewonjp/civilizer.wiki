@@ -10,8 +10,9 @@ For instance, the 1st search phrase will likely match more Fragments ( thus, ine
 **More Fragments of the search results usually mean less efficiency and mostly it would take more time until you reach exact information you would've targeted.**  
 Using the search operators usually will filter out irrelevant Fragments from your result so your search will be more efficient.
 
-* * *
 There are two types of operator : _Category Operators_ and _Flag Operators_:
+
+* * *
 
 **Category Operators**  
 These operators make your search keywords match only a specific category (content, title, tag, etc.) of Fragments.  
@@ -48,13 +49,14 @@ You can always combine two or more of these operators.
   - ex) **id: 1 3 5 9** --> will match 4 Fragments with id of 1, 3, 5, 9.
 
 > **[ About Colon (:) ]**  
-> _** Note that a colon (:) has a significant meaning for Civilizer Search Operators;**_  
+> **Note that a colon (:) has a significant meaning for Civilizer Search Operators**  
 > If your search phrase happens to have a colon **literally**, wrap it with double quotation marks (") such as **"some-keyword:"**.  
 >&nbsp;  
 > **[ Search considering Tag Hierarchy ]**  
 > **By default, tag keywords won't consider their hierarchies.**  
 > But targeting Fragments tagged by a specific tag or any of its descendants is possible using a '/h' flag operator. (See below)  
 
+* * *
 _**Flag Operators**_  
 These operators may be appended to the tail of a word (with slash) and let you control specific match requirements for that word.  
 
@@ -85,7 +87,6 @@ These operators may be appended to the tail of a word (with slash) and let you c
 
 > You can always combine two or more of these operators.    
 > ex) **Down/bc** will match **Download** or **Downside** NOT download either UpsideDown
-}}}
 
 * * *
 The above example of search phrase _**"big data"/c tag:databases**_ will match Fragments that satisfy the following conditions at the same time:   
