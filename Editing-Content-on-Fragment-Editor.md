@@ -46,8 +46,7 @@
    1. Click OK.
 - **_A Link to an image or web page_**
  - Full URLs to any web page will become clickable automatically.
-   - Any text starting with `http://` or `https://` will be recognized as a link to a web page.
-     - e.g. just typing `http://www.google.com` will be rendered as a clickable link. 
+   - Any text starting with `http://` or `https://` will be recognized as a link to a web page so it will be automatically clickable when it is rendered into HTML.
      - To prevent a specific URL from being clickable, do either of the following:
        - Wrap the URL text with Markdown literal syntax (`` `...` ``). 
        - Or select the URL text and click the toolbar menu of **"Code"** (a book icon)
