@@ -17,12 +17,14 @@ For instance, following things can be Fragments:
 - insightful maxims/proverbs/humors
 - and whatever knowledge/information you may want to access later. 
 What you are reading right now is a Fragment too.
+
 * * *
 ###### Content of a Fragment.
 - Fragments contain text mostly, but it can contain any format of data current Web technology (and your particular web browser) can deal with such as hyper links, images, videos, audio, etc.
 - You can edit a Fragment in Markdown markup language.  
   - Civilizer comes with a sample exemplar database where explanations of basic Markdown rules are included as Fragment forms.
 - Also Civilizer has its own Custom Markup Commands to provide some unique functionalities  and accomplish some of application-specific needs.
+
 * * *
 ###### Recommendations in editing and managing a Fragment:
 - Keep it as concise as possible.
