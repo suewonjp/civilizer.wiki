@@ -15,7 +15,7 @@ Civilizer Documentations (Under Construction!)
 - [Basic Operations for Tags](Basic-Operations-for-Tags)
 -  [Basic Operations for File Box](Basic-Operations-for-File-Box)
 - [Basic Operations for Search Dialog](Basic-Operations-for-Search-Dialog)
--  Panel Toolbar Menus 
+-  [Panel Toolbar Menus ](Panel-Toolbar-Menus )
 
 ##### More Advanced How-To:
 -  Editing Content on Fragment Editor
