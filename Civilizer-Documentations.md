@@ -4,8 +4,8 @@ Civilizer Documentations (Under Construction!)
 ##### Concepts:
 - [Fragment](Fragment)
 - [Tags on Civilizer](Tag)
-- File Box
-- Panels on Civilizer
+- [File Box](File-Box)
+- [Panels on Civilizer](Panels)
 - Searching Fragments on Civilizer
 - Private Home Directory for Civilizer
 
