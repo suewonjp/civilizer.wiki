@@ -3,8 +3,7 @@ Civilizer Documentations (Under Construction!)
 
 ##### Concepts:
 - [Fragment](Fragment)
-- Tags on Civilizer
- - Special Tags On Civilizer
+- [Tags on Civilizer](Tag)
 - File Box
 - Panels on Civilizer
 - Searching Fragments on Civilizer
