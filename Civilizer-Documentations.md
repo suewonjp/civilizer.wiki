@@ -10,8 +10,8 @@ Civilizer Documentations (Under Construction!)
 - [Private Home Directory for Civilizer](Private-Home-Directory)
 
 ##### Basic How-To:
-- Basic Operations for Fragments
- - Fragment Editor
+- [Basic Operations for Fragments](Basic-Operations-for-Fragments)
+ - [Fragment Editor](Fragment-Editor)
 - Basic Operations for Tags
  - Rules for your tag names
 -  Basic Operations for File Box
