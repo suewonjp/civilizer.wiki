@@ -35,7 +35,7 @@ Text inside [ ] denotes name of the command and the command will apply to any co
     - &#123;&#123;[tag] Tag-ID ... &#125;&#125;
     - Manually typing this command doesn't make sense.
     - You should use a dedicated **Drag & Drop** functionality to insert the command.
-      - Refer to the section of _**A Link to a Tag**_ in {{[frgm]27 this Fragment }}.
+      - Refer to the section of _**A Link to a Tag**_ in [Editing Content On Fragment Editor](Editing-Content-On-Fragment-Editor)
  - **Link to a File**
     - &#123;&#123;[file] File-ID ... &#125;&#125;
     - Manually typing this command doesn't make sense.
