@@ -8,6 +8,7 @@
   - _**Note that using single quotation marks (') won't work.**_
 - By default, when you type **multiple search keywords**, Civilizer finds you Fragments that **match all of the words**. 
 
+* * *
 ##### Two types of Search 
 When the Search Dialog appears, you will find two separate vertically placed tabs sitting on the dialog.  
 
