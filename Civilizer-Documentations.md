@@ -22,5 +22,5 @@ Civilizer Documentations (Under Construction!)
 -  Civilizer Search Operators 
 -  Civilizer Custom Markup Commands 
 -  Application Options for Civilizer 
--  [Importing/Exporting Data to/from Civilizer](Importing/Exporting Data to/from Civilizer) 
+-  [Importing/Exporting Data to/from Civilizer](Importing-Exporting-Data-to-from-Civilizer) 
 
