@@ -1,4 +1,4 @@
-Note that most of operations for Fragments are executed through its _**Context Menu**_, which can be invoked by _**Right Clicking on each of the Fragment headers**_. 
+> Note that most of operations for Fragments are executed through its _**Context Menu**_, which can be invoked by _**Right Clicking on each of the Fragment headers**_. 
 
 ###### Creating a new Fragment
 See [Fragment Editor](Fragment-Editor).
@@ -39,6 +39,7 @@ You need to go to the Trashcan prior to performing this operation.
   - Click the trash icon on _**Tag Palette**_ on your right side.
 1. Right Click on the header of Fragment you'd like to restore.
 1. Click _**Restore**_
+
 * * *
 ###### Relating Fragments
 1. By Drag & Drop:
