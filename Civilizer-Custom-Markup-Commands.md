@@ -1,0 +1,60 @@
+**Civilizer Custom Markup Commands** provides some extended functionalities for some unique but useful use cases that Markdown doesn't support.
+
+##### Syntax
+The syntax is either of the following. ( The syntax form has been burrowed from [Piggydb](http://piggydb.jp/en/d/1#r23) )
+* {{[ command name ] target text ... }}
+* {{{[ command name ] target text ... }}}
+
+Text inside [ ] denotes name of the command and the command will apply to any content inside double (or triple) curly braces.
+
+* * *
+
+- **Colorizing Commands**
+ - These commands can be used to colorize any text inside it.
+ - In [Fragment Editor](Fragment-Editor), when you hover on the toolbar menu located on the far right, a colorful drop down menu will appear.
+   - Just clicking one of them is equivalent to manually typing a corresponding command (illustrated below).
+ - Currently, each command is:
+   - &#123;&#123;[clr-c] ... &#125;&#125; Cyan color
+   - &#123;&#123;[clr-b] ... &#125;&#125; Blue color
+   - &#123;&#123;[clr-r] ... &#125;&#125; Red color
+   - &#123;&#123;[clr-g] ... &#125;&#125; Green color
+   - &#123;&#123;[clr-y] ... &#125;&#125; Yellow color
+   - &#123;&#123;[clr-m] ... &#125;&#125; Magenta color
+   - &#123;&#123;[clr-v] ... &#125;&#125; Violet color
+   - &#123;&#123;[clr-br] ... &#125;&#125; Brown color
+- **Line Styling Commands**
+ - **Strike-through**
+   - &#123;&#123;[st] ... &#125;&#125;
+ - **Underline and Bold**
+   - &#123;&#123;[usb] ... &#125;&#125;
+- **Linking Commands**
+ - **Link to a Fragment**
+   - &#123;&#123;[frgm] Fragment-ID ... &#125;&#125;
+   - This command can be inserted via the toolbar menu in the Fragment Editor.
+ - **Link to a Tag**
+    - &#123;&#123;[tag] Tag-ID ... &#125;&#125;
+    - Manually typing this command doesn't make sense.
+    - You should use a dedicated **Drag & Drop** functionality to insert the command.
+      - Refer to the section of _**A Link to a Tag**_ in {{[frgm]27 this Fragment }}.
+ - **Link to a File**
+    - &#123;&#123;[file] File-ID ... &#125;&#125;
+    - Manually typing this command doesn't make sense.
+    - You should use a dedicated **Drag & Drop** functionality to insert the command.
+      - Refer to the section of **Inserting a link to a File into a Fragment** on {{[frgm]21 this Fragment }}.
+- **Embedding Command**
+ - &#123;&#123;[frgm-embed] Fragment-ID ... &#125;&#125;
+ - This command embeds the content of the Fragment denoted by the ID.
+ - Currently, no UI is provided for the command.
+ - {{[clr-r] Don't embed a Fragment into the same Fragment (recursively)!!! }} 
+   - The resulting behavior is undefined but possibly will crash your browser or make it not responding.
+- **Inline HTML Commands**
+ - Markdown basically accepts any HTML tags, however, Civilizer is blocking this feature for various reasons.
+ - Civilizer provides Inline HTML Commands as follow and they will let the browser interpret HTML code inside them.
+   - For inserting **inline element ( such as <span> )** HTMLs (double curly braces) : &#123;&#123;[html] ... HTML ... &#125;&#125;
+   - For inserting **block element ( such as <div> ) ** HTMLs (triple curly braces) : &#123;&#123;&#123;[html] ... HTML ... &#125;&#125;&#125;
+ - Alternatively, select your target HTML code and press the corresponding toolbar menu in the Fragment Editor.
+
+> Sometimes ill-formed HTML code (such as with inconsistent opening and closing tags) might get your browser render very ugly page layout (or nothing at all) so please, be careful.  
+> When you copy and paste some external source's HTML code inside Inline HTML Commands, review the HTML very carefully and  remove any Javascript code from the HTML.   
+> Also note that Civilizer will silently ignore any of the following HTML tags even they are placed inside Inline HTML Commands.  
+- <html>, <head>, <body>, <link>, <script>  
