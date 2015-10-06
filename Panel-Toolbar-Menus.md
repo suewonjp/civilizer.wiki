@@ -1,0 +1,32 @@
+Each of [Panels](Panels) has its own **Panel Toolbar**.  
+This toolbar will be always visible unless the owner Panel gets toggled off.
+
+Each of menus (in left to right order) is as follows: 
+- **Fragment Selection Checkbox**
+ - Selects or deselects all Fragments on the Panel.
+ - Selected Fragments will appear on Selection Box on the sidebar.
+- **New Fragment Button** 
+ - Opens [Fragment Editor](Fragment-Editor) for creating and editing a new Fragment.
+- **Search Button** 
+ - Opens Search Dialog
+- **Previous Page Button**
+ - Navigates to the previous page.
+ - This button is visible only when it is necessary.
+- **Next Page Button** 
+ - Navigates to the next page.
+ - This button is visible only when it is necessary.
+- **Home Button** 
+ - Fetches all the Fragments.
+ - This will be the default state whenever you start or refresh the application.
+- **Sort Button** 
+ - Opens Sort Options Dialog
+- **Fragment Scale Slider**
+ - Tunes how many Fragments are visible within the screen. 
+ - Moving the slider button to the far left will show as many Fragments as possible in the screen by reducing size of an individual Fragment.
+   - Only the header of each Fragment will be visible.
+   - But double clicking on the header will get all of the clicked Fragment visible again.
+ - Moving the slider button to the far right will show each individual Fragment at the full scale size ( which is default ).
+   - That means only small number of Fragments will be visible in the screen.
+   - Double clicking on the header will get the clicked Fragment invisible but its header.
+ - Moving the slider button anywhere in-between will show the Fragments of some intermediate state.
+ - _**Note that the header of each Fragment is always visible**_.
