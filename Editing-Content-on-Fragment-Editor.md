@@ -27,7 +27,7 @@
  - Drop down menus for colorizing can appear by hovering on the toolbar menu located on the far right. ( an icon of a small triangle )
  - First select the text ( or multiple lines ) you want to colorize, and then click one of the menu.
  - No shortcut keys are associated with the menus.
- - This function is provided via one of Civilizer Custom Markup commands .
+ - This function is provided via one of [Civilizer Custom Markup commands](Civilizer-Custom-Markup-commands).
    - Markdown doesn't provide any native syntax for styling of colorizing.
 - **Vertical Line Moving**
  - By pressing _**Shift + Up/Down**_, you can vertically move a line under the caret upward or downward.
