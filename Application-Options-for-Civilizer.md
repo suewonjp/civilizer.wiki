@@ -1,8 +1,8 @@
-_**"app-options.properties"**_ file (which is located under the [Private Home Directory](Private-Home-Directory) contains application options to control various application behaviors.
+_**"app-options.properties"**_ file ( which is located under the [Private Home Directory](Private-Home-Directory) ) contains application options to control various application behaviors.
 
 ###### civilizer.db_file_prefix
 - A path to your database file.
-- The default value : _database/civilizer_.
+- The default value : _database/civilizer_
  - So the database file will be automatically created to _**"[path to your Private Home Directory]/database/civilizer.h2.db"**_ by default.
 - It's OK that you copy this database file to other machines or a cloud file system for backups or sharing it with your other devices.
 - Note that Civilizer only communicates to a single database file after it starts running.
@@ -11,7 +11,7 @@ _**"app-options.properties"**_ file (which is located under the [Private Home Di
 
 ###### civilizer.file_box_home
 - A path to [File Box](File-Box) storage.
-- The default value : _files_.
+- The default value : _files_
  - So the File Box directory will be automatically created to _**"[path to your Private Home Directory]/files"**_ by default.
 
 ###### civilizer.items_per_page
