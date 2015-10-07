@@ -1,7 +1,7 @@
 **Civilizer Search Operators** have been implemented to help users tune their search phrases so that they can get more fine-grained search results.
 This kind of concept already has been out there for a long time such as [Google Search Operators](http://www.googleguide.com/advanced_operators_reference.html ""). 
 
-For instance, the 1st search phrase will likely match more Fragments ( thus, inefficient ) than 2nd search phrase.    
+For instance, the 1st search phrase will likely match more Fragments ( thus, inefficient ) than the 2nd search phrase.    
 
 1. big data databases
 1. "big data"/c tag:databases
