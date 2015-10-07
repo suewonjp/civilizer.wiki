@@ -15,7 +15,7 @@ When the Search Dialog appears, you will find two separate vertically placed tab
 - _**Quick Search (Default)**_
   - This tab has only one text input component.
   - Just type search phrase you'd like and press Enter or click the submit button below.
-  - You can specify your search phrase in a more detailed way using Civilizer Search Operators .
+  - You can specify your search phrase in a more detailed way using [Civilizer Search Operators](Civilizer-Search-Operators).
 - _**Normal Search**_
   - When you click this tab, you'll see more of UI components.
   - You can type specific search phrase for each specific category.
