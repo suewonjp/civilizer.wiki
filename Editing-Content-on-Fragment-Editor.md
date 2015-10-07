@@ -6,9 +6,9 @@
    - Unordered list(Bulleted list), Ordered list(Numeric list)
    - Quoting
    - Line indenting/outdenting
- - Adding links to images/web pages/Fragments.
+ - Adding links to images/web pages/[Fragments](Fragment).
 - You need to first **select text (or multiple lines of text)** before executing the menus.
-- Each menu corresponds to one of Markdown commands or Civilizer Custom Markup commands.
+- Each menu corresponds to one of Markdown commands or [Civilizer Custom Markup commands](Civilizer-Custom-Markup-commands).
  - So alternatively, you can type the underling commands directly without using toolbar menus and sometimes it is more faster.
 - Also most of the menus have their own shortcut keys assigned.
  - When you hover on each menu, a simple tooltip message will appear to let you know which shortcut key sequence it is assigned to.
