@@ -21,7 +21,7 @@
     - Indent by 4 spaces : press the _**Tab**_ key
     - Outdent by 4 spaces : press the _**Shift + Tab**_ key
     - These functions are not associated with any toolbar menu.
-    - These functions are useful if you want preformat multiple lines at once.
+    - These functions are useful if you want to preformat multiple lines at once.
 - **_Text Colorizing_**
  - By Colorizing some of your text, you can make it more distinguishable than just styling it with bold or italic.
  - Drop down menus for colorizing can appear by hovering on the toolbar menu located on the far right. ( an icon of a small triangle )
@@ -30,10 +30,10 @@
  - This function is provided via one of [Civilizer Custom Markup commands](Civilizer-Custom-Markup-commands).
    - Markdown doesn't provide any native syntax for styling of colorizing.
 - **Vertical Line Moving**
- - By pressing _**Shift + Up/Down**_, you can vertically move a line under the caret upward or downward.
+ - By pressing _**Alt + Up/Down**_, you can vertically move a line under the caret upward or downward.
  - Also by pressing the same key combination after selecting multiple lines, you can vertically move those lines upward or downward.
 - **Duplicating Lines**
- - By pressing _**Control + Shift + Up/Down**_, you can duplicate a line under the caret.
+ - By pressing _**Alt + Shift + Up/Down**_, you can duplicate a line under the caret.
  - Also by pressing the same key combination after selecting multiple lines, you can duplicate those lines.  
 - **Folding**
  - Folding can make some block of your content togglable, which means you can make it show/hide by clicking a button or title attached to it.
