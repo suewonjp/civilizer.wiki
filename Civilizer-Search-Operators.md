@@ -74,7 +74,7 @@ These operators may be appended to the tail of a word (with slash) and let you c
   - ex)**mail/e** will match **email or Gmail NOT mails**
 - /r
   - Regular Expression
-  - ex) {{[clr-br] **https?/r** }} will match {{[clr-br] **http or https or https:// NOT ftp** }}
+  - ex) **https?/r** will match **http or https or https:// NOT ftp**
 - /-
   - Inverse; 
   - will return results not matching the pattern.
@@ -90,8 +90,8 @@ These operators may be appended to the tail of a word (with slash) and let you c
 
 * * *
 The above example of search phrase _**"big data"/c tag:databases**_ will match Fragments that satisfy the following conditions at the same time:   
-1. Fragments whose content or title contains one or more words of **big data**:
- - Case MATTERS because of the /c Flag Operator
- - The search will match a word **big data** ( 'big' and space and 'data' altogether ) because of the  **double quotation marks**.  
-    - Read  [Basic Operations for Search Dialog](Basic-Operations-for-Search-Dialog) about how double quotes work.
-1. Fragments whose Tags contain a word **databases**.
+- Fragments whose content or title contains one or more words of **big data**:
+  - Case MATTERS because of the /c Flag Operator
+  - The search will match a word **big data** ( 'big' and space and 'data' altogether ) because of the  **double quotation marks**.  
+     - Read  [Basic Operations for Search Dialog](Basic-Operations-for-Search-Dialog) about how double quotes work.  
+- Fragments whose Tags contain a word **databases**.
