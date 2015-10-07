@@ -13,6 +13,12 @@ You can view content of a Fragment by clicking on the ID of the Fragment.
  
 By clicking on the ID, a pop-up window will appear at the lower-right corner of the screen.  
 The pop-up window is sticky so it will appear even when you scroll the page up and down.
+
+> [NOTE] **Don't use the browser menus such as "Open Link In New Tab" or "Open Link In New Window"** to peek a Fragment in a separate tab or window.    
+> Currently, clicking that kind of menu will show the Fragment with a very unpleasant layout to view with.  
+> Just clicking on the ID or title will open the dedicated pop-up window with a decent layout.
+>
+>
 > [Tip] Double clicking on the title bar of the pop-up window will make the window minimized.    
 > Double clicking on the title once again will restore the window to the normal size.
 
