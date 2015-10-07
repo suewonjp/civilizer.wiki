@@ -1,5 +1,5 @@
 ###### Uploading a File
-1. Right click anywhere on the empty space in File Box.
+1. Right click anywhere on the empty space in File Box ( located on the right side bar ).
 1. Click _**Upload File**_ from the context menu.
 1. The **Upload Dialog** will appear.
 1. Select the destination folder where your file will be placed in File Box.
@@ -16,7 +16,7 @@ The Fragment that you want to have a link to a file needs to be in edit mode.
 1. Open [Fragment Editor](Fragment-Editor) to edit the Fragment that you want to have a link to a file.
 1. Grab the target file in File Box with your mouse.
 1. Drag and drop it to the content textarea in Fragment Editor.
-1. A Civilizer Custom Markup Command will be generated at the place where the caret was located.
+1. A [Civilizer Custom Markup Command](Civilizer-Custom-Markup-Commands) will be generated at the place where the caret was located.
 1. After saving the Fragment, you can see a link to the file generated.
 1. What will happen by clicking the link depends on:
   - the type of file.
