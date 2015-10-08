@@ -1,4 +1,4 @@
-Civilizer Documentations (Under Construction!)
+Civilizer Documentations
 ----------------
 
 ##### Concepts:
@@ -23,4 +23,5 @@ Civilizer Documentations (Under Construction!)
 -  [Civilizer Custom Markup Commands](Civilizer-Custom-Markup-Commands) 
 -  [Application Options for Civilizer](Application-Options-for-Civilizer)
 -  [Importing/Exporting Data to/from Civilizer](Importing-Exporting-Data-to-from-Civilizer) 
+- [Running Civilizer in a more customized way](Running-Civilizer-in-a-more-customized-way)
 
