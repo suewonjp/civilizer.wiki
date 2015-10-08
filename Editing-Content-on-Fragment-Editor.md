@@ -33,7 +33,7 @@
  - By pressing _**Alt + Up/Down**_, you can vertically move a line under the caret upward or downward.
  - Also by pressing the same key combination after selecting multiple lines, you can vertically move those lines upward or downward.
 - **Duplicating Lines**
- - By pressing _**Alt + Shift + Up/Down**_, you can duplicate a line under the caret.
+ - By pressing _**Control + Alt + Up/Down**_, you can duplicate a line under the caret.
  - Also by pressing the same key combination after selecting multiple lines, you can duplicate those lines.  
 - **Folding**
  - Folding can make some block of your content togglable, which means you can make it show/hide by clicking a button or title attached to it.
