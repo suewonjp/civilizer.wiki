@@ -9,8 +9,8 @@
 - By default, when you type **multiple search keywords**, Civilizer finds you Fragments that **match all of the words**. 
 
 * * *
-##### Two types of Search 
-When the Search Dialog appears, you will find two separate vertically placed tabs sitting on the dialog.  
+##### Types of Search 
+When the Search Dialog appears, you will find multiple separate vertically placed tabs sitting on the dialog.  
 
 - _**Quick Search (Default)**_
   - This tab has only one text input component.
@@ -30,3 +30,9 @@ When the Search Dialog appears, you will find two separate vertically placed tab
         - **big data** technology
         - etc.
   - After completing your search phrase, you can click the submit button below to kick the search.
+- _**Search History**_
+ - Since version 0.9.0.RC2
+ - You can search with search phrases with which you searched previously at least once.
+ - You can edit and remove the specific entity of the history.
+ - To kick the search, you need to click one of the icons on the left (a magnifier icon) or press ENTER while one of the input boxes has focus.
+   - _**Clicking the submit button at the bottom won't work when using Search History tab**_.
