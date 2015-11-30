@@ -1,7 +1,7 @@
 > Currently, you can start Civilizer with:
  - a different port number 
- - and a different {{[frgm]33 Private Home Directory }} path 
- - and {{[frgm]34 different options specified in each "app-options.properties" }} file under each Private Home.  
+ - and a different [Private Home Directory](private-home-directory) path 
+ - and [different options specified in each "app-options.properties"](application-options-for-civilizer) file under each Private Home. 
 
 ###### Using a command prompt
 - Windows Users:
