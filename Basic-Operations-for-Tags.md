@@ -28,7 +28,7 @@
       1. Then, click the button with a check mark on it.
       1. When you have too many tags to select from, just type a portion of the name in the input box to filter out to a few, which will be easier to pick from.
 
-###### Searching an existing Tag
+###### Searching an existing Tag  (Since version 0.9.0.RC3)
 1. Type a tag name in the input box on Tag Palette on your right side.
     - The input box is located on the right side of the trashcan icon.
 1. No full name is necessary. Just a couple of initial spellings (case insensitive) for the name will bring up autocomplete UI.
