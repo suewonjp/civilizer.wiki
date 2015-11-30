@@ -28,6 +28,16 @@
       1. Then, click the button with a check mark on it.
       1. When you have too many tags to select from, just type a portion of the name in the input box to filter out to a few, which will be easier to pick from.
 
+###### Searching an existing Tag
+1. Type a tag name in the input box on Tag Palette on your right side.
+    - The input box is located on the right side of the trashcan icon.
+1. No full name is necessary. Just a couple of initial spellings (case insensitive) for the name will bring up autocomplete UI.
+1. Choose what you look for from the list by pressing ENTER key or mouse click.
+    - The tag button you look for will appear just below the trashcan icon.
+        - You can right click on the tag button for more operations.
+    - You can bring up all the Fragments for the tag by pressing ENTER key from the input box.
+    - You can clear the tag name from the input box by pressing ESC key.
+
 * * *
 ###### Trashing a Tag
 1. Right click on the tag you'd like to edit.
