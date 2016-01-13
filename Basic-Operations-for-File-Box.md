@@ -41,3 +41,21 @@ The Fragment that you want to have a link to a file needs to be in edit mode.
 ###### Deleting a File/Folder
 1. Right click on the file/folder you'd like to delete.
 1. Click OK on the confirm dialog.
+
+###### File Info (Since 0.9.0.RC4)
+1. Right click on the file/folder you'd like to check out.
+1. This will bring up the information window for the file/folder.
+  - You have a path to the file/folder at the top.
+      - If the target is a file, the path is clickable.
+      - So you can download or view the file based on your browser's setting on the file type. 
+  - You'll see ***Get Fragments Containing This File*** link in the middle.
+      - By clicking the link, all Fragments linked with that file will be fetched up.
+  - If the file is a image format that Civilizer recognizes, then the window will display the image.
+
+###### Limitations of File Box
+1. You can't update any of existing files in File Box through Civilizer UI interface.
+  - When you try to upload a file to the location where a file with the same name already has been placed, an error will occur.
+  - You can do either of the following workarounds:
+      - Delete or move the existing file first, then upload the new file.
+      - Highly likely, you may have access to the underling file system if you run Civilizer on your desktop. So you can replace the target file via the native file system.
+          - To figure out the File Box location on your file system, refer to civilizer.file_box_home option in your _app-options.properties_ file 
