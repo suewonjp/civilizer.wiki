@@ -21,7 +21,9 @@ The Fragment that you want to have a link to a file needs to be in edit mode.
 1. What will happen by clicking the link depends on:
   - the type of file.
   - behavior of your browser specified for that type of file. (mostly downloading)
+
 * * *
+
 ###### Renaming a File/Folder
 1. Right click on the file/folder you'd like to rename.
 1. A dialog appears.
