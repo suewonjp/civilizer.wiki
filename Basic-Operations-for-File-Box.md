@@ -58,4 +58,4 @@ The Fragment that you want to have a link to a file needs to be in edit mode.
   - You can do either of the following workarounds:
       - Delete or move the existing file first, then upload the new file.
       - Highly likely, you may have access to the underling file system if you run Civilizer on your desktop. So you can replace the target file via the native file system.
-          - To figure out the File Box location on your file system, refer to civilizer.file_box_home option in your _app-options.properties_ file 
+          - To figure out the File Box location on your file system, refer to [civilizer.file_box_home](application-options-for-civilizer) option in your _app-options.properties_ file 
