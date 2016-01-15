@@ -9,7 +9,6 @@
 - Note that typed Tags will be added to the Fragment _**after you save the Fragment**_.
   - Also note that a new Tag will be created and stored in the database after you save the Fragment.
 
-* * *
 ###### Creating a Tag
 - Click the tag icon ( with a plus (+) symbol ) on Tag Palette on your right side.
   - A _**Tag Editor**_ will appear.
@@ -38,7 +37,6 @@
     - You can bring up all the Fragments for the tag by pressing ENTER key from the input box.
     - You can clear the tag name from the input box by pressing ESC key.
 
-* * *
 ###### Trashing a Tag
 1. Right click on the tag you'd like to edit.
 1. Click _**Trash**_.
@@ -47,4 +45,18 @@
     - But the tag itself will remain.
   - If the tag contains no Fragment, the tag will disappear from the storage.
 
+###### Tag Information (Since version 0.9.0.RC4)
+1. Right click on the tag you'd like to check out.
+1. Click _**Info**_.
+  - This will bring up **Tag Info dialog**.
+1.  The Tag Info dialog looks similar to the Tag Editor, but nothing can be modified.
+  - By clicking the tag icon next to the tag name at the top, Fragments pertaining to the tag will be fetched.
+  - Also by clicking any of its children or parents, the dialog will be refreshed and show the information of the clicked tag.
+1. The number of Fragments is shown at the next to the tag name;
+  - For example, _civilizer [ 22 (27) ]_ indicates that:
+        - the tag named "civilizer" has 22 Fragments associated with it.
+        - But, it has 27 Fragments by considering all of its descendant tags.
+
+
+* * *
 > [Tip] You can also perform the above operations for tag icons located on other areas such as Fragment headers.
