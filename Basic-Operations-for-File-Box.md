@@ -51,7 +51,7 @@ The Fragment that you want to have a link to a file needs to be in edit mode.
       - If the target is a file, the path is clickable.
       - So you can download or view the file based on your browser's setting on the file type. 
   - You'll see ***Get Fragments Containing This File*** link in the middle.
-      - By clicking the link, all Fragments linked with that file will be fetched up.
+      - By clicking the link, all Fragments linked with that file will be fetched.
   - If the file is a image format that Civilizer recognizes, then the window will display the image.
 
 ###### Limitations of File Box
