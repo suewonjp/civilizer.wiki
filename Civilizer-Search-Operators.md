@@ -85,8 +85,11 @@ These operators may be appended to the tail of a word (with slash) and let you c
   - will consider each Tag's hierarchy when performing searches.
   - ex) **tag:business/h** will match any **Fragment tagged by a tag 'business' or any of its descendant tags**
 
-> You can always combine two or more of these operators.    
-> ex) **Down/bc** will match **Download** or **Downside** NOT download either UpsideDown
+> - You can always combine two or more of these operators.    
+>    - ex) **Down/bc** will match **Download** or **Downside** NOT download either UpsideDown
+> - /b, /e, /w operators are supposed to be used with words consisting of **alphanumeric** characters and **underscore**( _ ) only.
+>   - Searching with other characters using these operators might cause errors.
+>   - When you search with phrases containing non-alphanumeric characters (such as (,),#,$,@, etc. --- except an underscore), you don't need to use these operators.
 
 * * *
 The above example of search phrase _**"big data"/c tag:databases**_ will match Fragments that satisfy the following conditions at the same time:   
