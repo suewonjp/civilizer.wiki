@@ -2,7 +2,7 @@ If you want to build Civilizer on your own, you need the following as a minimum:
 
 - JDK 1.7 or above
 
-##### Using Gradle
+### Using Gradle
 ***You don't need to install Gradle(http://www.gradle.org) or anything. Just execute the following command:*** (Assume you are at the root directory of the source package)
 
 - Windows Users:
@@ -14,7 +14,7 @@ If you just want to build Civilizer from the latest source code, this is the eas
 
 All other methods require Maven (https://maven.apache.org/) installed on your system. Basically, you don't need to bother with installing and using it unless you think of developing and contributing some code.
 
-##### Using Maven
+### Using Maven
 First, install Maven (https://maven.apache.org/) on you system. 
 
 You can execute commands as follows at the root directory of the source package:
@@ -31,7 +31,7 @@ You can execute commands as follows at the root directory of the source package:
 - To compile the binary and load the application onto a Jetty server on the fly:  
     - _mvn jetty:run_
    
-##### Using Eclipse IDE (Maven required)
+### Using Eclipse IDE (Maven required)
 Among all the variations of Eclipse IDEs, Spring Tool Suite (https://spring.io/tools) is recommended.
 
 1. Install the latest _Maven integration in Eclipse (m2e)_ plugin.
@@ -40,7 +40,7 @@ Among all the variations of Eclipse IDEs, Spring Tool Suite (https://spring.io/t
   - Use _import an existing project into workspace_ menu
   - ( Don't use _import an existing maven project into workspace_ )
 
-##### Using shell scripts provided (Maven required)
+### Using shell scripts provided (Maven required)
 Shell scripts are provided to build all the binaries/resources and package them all at once: ( You rarely use these scripts... )
 
 **However, the shell scripts invoke Maven commands underneath, so you need to first install it on your system.**
