@@ -1,9 +1,11 @@
 If you want to build Civilizer on your own, you need the following as a minimum:
 
 - JDK 1.7 or above
+- Defining [JAVA_HOME](https://docs.oracle.com/cd/E19182-01/820-7851/inst_cli_jdk_javahome_t/) environment variable which points to your Java installation directory
 
 ### Using Gradle
-***You don't need to install Gradle(http://www.gradle.org) or anything. Just execute the following command:*** (Assume you are at the root directory of the source package)
+***You don't need to install Gradle(http://www.gradle.org) or anything. Just execute the following command:***  
+(Assume you are at the root directory of the source package)
 
 - Windows Users:
  - _gradlew.bat all_
@@ -53,4 +55,3 @@ Shell scripts are provided to build all the binaries/resources and package them 
         - Run ***tools/build/build-all.sh*** from the command line powered by Babun.
 - Other OS Users:
     - Run ***tools/build/build-all.sh*** from the command line.
-
