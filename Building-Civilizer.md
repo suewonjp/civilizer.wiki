@@ -9,6 +9,7 @@ If you want to build Civilizer on your own, you need the following as a minimum:
 
 - Windows Users:
  - _gradlew.bat all_
+        - If this doesn't work, check out you've set JAVA_HOME environment variable to your system.
 - Other OS Users:
  - _./gradle all_
 
