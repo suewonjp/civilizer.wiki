@@ -9,7 +9,7 @@
 - By default, when you type **multiple search keywords**, Civilizer finds you Fragments that **match all of the words**. 
   - In contrast, when you want to find Fragments that match just any of given words, use **any:** followed by your search keywords.
   - For example, you can search like **any: android iphone** to match Fragments containing either of the words or both.
-  - Refer to [Civilizer Search Operators](Civilizer-Search-Operators) to know how to make your search more effective.
+  - Refer to [Civilizer Search Operators](Civilizer-Search-Operators) to know how to search Fragments more effectively.
 
 * * *
 ### :heavy_check_mark: Types of Search 
