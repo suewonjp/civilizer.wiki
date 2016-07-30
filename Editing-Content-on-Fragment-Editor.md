@@ -1,4 +1,4 @@
-#### Fragment Editor Toolbar Menu Basics
+### :heavy_check_mark: Fragment Editor Toolbar Menu Basics
 - Toolbar Menus are provided to help users do the following and others:
  - styling the text
    - Heading, Bold, Italic, Strike-through, Underline, Colorizing.
@@ -14,7 +14,7 @@
  - When you hover on each menu, a simple tooltip message will appear to let you know which shortcut key sequence it is assigned to.
 
 * * *
-#### Advanced Functionalities of Fragment Editor
+### :heavy_check_mark: Advanced Functionalities of Fragment Editor
 - **_Line Indenting/Outdenting_**
  - Indenting or outdenting lines by a single space can be done clicking each corresponding buttons on the toolbar.
  - Also you can indent/outdent lines by 4 spaces using the TAB/SHIFT key press:
@@ -68,5 +68,5 @@
    1. After saving the Fragment, you can see a link to the Tag generated.
 
 * * *
-#### Limitations
+### :heavy_check_mark: Limitations
 - No current support for redo/undo
