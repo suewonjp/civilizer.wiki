@@ -62,7 +62,7 @@ Text inside [ ] denotes name of the command and the command will apply to any co
 - `<html>, <head>, <body>, <link>, <script>`  
 
 
-### :heavy_check_mark: How to input LITERAL CURLY BRACES** (since 0.9.0.RC5)
+### :heavy_check_mark: How to input LITERAL CURLY BRACES (since 0.9.0.RC5)
  - As you see, double or triple curly braces have a significant role for Custom Markup Commands. This will be a problem when you want to insert literal double or triple curly braces.
  - Say, you want to insert **{{ hello }}** literally.
      - One option is, just be patient with single braces like **{ hello }**. :-)
