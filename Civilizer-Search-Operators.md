@@ -94,6 +94,6 @@ These operators may be appended to the tail of a word (with slash) and let you c
 The above example of search phrase _**"big data"/c tag:databases**_ will match Fragments that satisfy the following conditions at the same time:   
 - Fragments whose content or title contains one or more words of **big data**:
   - Case MATTERS because of the /c Flag Operator
-  - The search will match a word **big data** ( 'big' and space and 'data' altogether ) due to the **double quotation marks**.  
+  - The search will match the exact phrase **big data** ( 'big' and space and 'data' ) due to the **double quotation marks**.  
      - Read [Basic Operations for Search Dialog](Basic-Operations-for-Search-Dialog) about how double quotes work.  
 - Fragments whose Tags contain a word **databases**.
