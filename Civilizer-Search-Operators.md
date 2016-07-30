@@ -14,7 +14,7 @@ There are two types of operator : _Category Operators_ and _Flag Operators_:
 
 * * *
 
-**Category Operators**  
+### :heavy_check_mark: Category Operators
 These operators make your search keywords match only a specific category (content, title, tag, etc.) of Fragments.  
 You can always combine two or more of these operators.
 
@@ -57,7 +57,7 @@ You can always combine two or more of these operators.
 > But targeting Fragments tagged by a specific tag or any of its descendants is possible using a '/h' flag operator. (See below)  
 
 * * *
-_**Flag Operators**_  
+### :heavy_check_mark: Flag Operators
 These operators may be appended to the tail of a word (with slash) and let you control specific match requirements for that word.  
 
 - /c
