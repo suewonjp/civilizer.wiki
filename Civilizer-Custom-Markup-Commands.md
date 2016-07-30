@@ -55,7 +55,7 @@ Text inside [ ] denotes name of the command and the command will apply to any co
  - Alternatively, select your target HTML code and press the corresponding toolbar menu in the Fragment Editor.
 
 > Sometimes ill-formed HTML code (such as with inconsistent opening and closing tags) might get your browser render very ugly page layout (or nothing at all) so please, be careful.  
-> When you copy and paste some external source's HTML code inside Inline HTML Commands, review the HTML very carefully and  remove any Javascript code from the HTML.   
+> When you copy and paste some external source's HTML code inside Inline HTML Commands, review the HTML very carefully and  **remove any Javascript code from the HTML**.   
 > Also note that Civilizer will silently ignore any of the following HTML tags even they are placed inside Inline HTML Commands.  
 - `<html>, <head>, <body>, <link>, <script>`  
 
