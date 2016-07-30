@@ -5,13 +5,13 @@ _**"app-options.properties"**_ file ( which is located under the [Private Home D
 - The default value : _database/civilizer_
  - So the database file will be automatically created to _**"[path to your Private Home Directory]/database/civilizer.h2.db"**_ by default.
 - Examples:
- - _db/cvz_ ~~~~~> _[path to your Private Home Directory]_/db/cvz.h2.db
- - ~/personal-data/cvz ~~~~~> _[path to Your Home Directory]_/personal-data/cvz.h2.db
- - /opt/my-files/cvz ~~~~~> /opt/my-files/cvz.h2.db
+ - _db/cvz_ :arrow_right: _[path to your Private Home Directory]_/db/cvz.h2.db
+ - ~/personal-data/cvz :arrow_right: _[path to Your Home Directory]_/personal-data/cvz.h2.db
+ - /opt/my-files/cvz :arrow_right:/opt/my-files/cvz.h2.db
  - **[For Windows Users!!!]** 
-     - Use `/` (slash) instead of `\` (back slash). If you insist on using back slash, use '\\'. **A single '\' won't work.**
-     - C:/personal-data/cvz ~~~~~> C:\\personal-data\\cvz.h2.db
-     - ~/personal-data/cvz ~~~~~> (Mostly) C:\\Users\\_[Your User Name]_\\personal-data\\cvz.h2.db
+     - Use `/` (slash) instead of `\` (back slash). If you insist on using back slash, use \\\\ (double back slashes). **A single \\ won't work.**
+     - C:/personal-data/cvz :arrow_right: C:\\personal-data\\cvz.h2.db
+     - ~/personal-data/cvz :arrow_right: (Mostly) C:\\Users\\_[Your User Name]_\\personal-data\\cvz.h2.db
      - Also, note that if you want to use **non-English path**, you might want to **save app-options.properties file in UTF-8 encoding**. (Use 'Save as' menu of Notepad.exe)
 - It's OK that you copy this database file to other machines or a cloud file system for backups or sharing it with your other devices.
 - Note that Civilizer only communicates to a single database file after it starts running.
