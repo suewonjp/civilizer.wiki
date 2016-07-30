@@ -1,16 +1,16 @@
 Fragments can be edited with Fragment Editor which is basically an extended Markdown editor.
 
-##### Trigger the Fragment Editor for a new Fragment
-> Click a button with a plus (+) symbol at the upper-left corner or bottom-left corner of the screen.  
+### :heavy_check_mark:  Trigger the Fragment Editor for a new Fragment
+Click a button with a plus (+) symbol at the upper-left corner or bottom-left corner of the screen.  
 Those buttons are visible all the time.
 
-##### Trigger the Fragment Editor for an existing Fragment
-> 1. Right click on the header of each Fragment.  
->   - The header has a message such as <span style="color:blue"> Right Click for Menu</span> on it.  
-> 1. It will show you a context menu.  
-> 1. Then click _**Edit**_.  
+### :heavy_check_mark:  Trigger the Fragment Editor for an existing Fragment
+1. Right click on the header of each Fragment.  
+   - The header has a message such as <span style="color:blue"> Right Click for Menu</span> on it.  
+1. It will show you a context menu.  
+1. Then click _**Edit**_.  
 
-##### The editor consists of the following user interface components (in a top to bottom order)
+### :heavy_check_mark:  The editor consists of the following user interface components (in a top to bottom order)
 1. Input for a Fragment Title
 1. Input for Tag names
  - _**Multiple Tag names should be comma-separated.**_
@@ -24,12 +24,11 @@ Those buttons are visible all the time.
   1. **Save** button
     - It saves the Fragment into the database.
 
-##### Extra features
+### :heavy_check_mark: Extra features
 - You can drag around the editor by grabbing either of:
   - Title bar (where the close button is located
   - Bottom section in gray color where Preview and Save buttons are located.
 - You can resize the editor.
 - You can quickly minimize/restore the editor by double clicking on its title bar.
-
 
 Read [Editing Content on Fragment Editor](Editing-Content-on-Fragment-Editor) for how to create or edit your content enjoyably
