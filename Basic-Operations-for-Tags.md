@@ -1,4 +1,4 @@
-###### Adding a Tag to a Fragment
+### :heavy_check_mark: Adding a Tag to a Fragment
 - Open [Fragment Editor](Fragment-Editor) for a Fragment you want to tag.
 - You'll see the **tag input box** located just above the toolbar.
   - When you type any **existing** Tag name, autocomplete list box will appear.
@@ -9,12 +9,12 @@
 - Note that typed Tags will be added to the Fragment _**after you save the Fragment**_.
   - Also note that a new Tag will be created and stored in the database after you save the Fragment.
 
-###### Creating a Tag
+### :heavy_check_mark: Creating a Tag
 - Click the tag icon ( with a plus (+) symbol ) on Tag Palette on your right side.
   - A _**Tag Editor**_ will appear.
   - Refer to **Editing a Tag** section for operations of Tag Editor.
 
-###### Editing a Tag
+### :heavy_check_mark: Editing a Tag
 1. Right click on the tag you'd like to edit.
 1. Click _**Edit**_.
 1. A _**Tag Editor**_ will appear.
@@ -27,7 +27,7 @@
       1. Then, click the button with a check mark on it.
       1. When you have too many tags to select from, just type a portion of the name in the input box to filter out to a few, which will be easier to pick from.
 
-###### Searching an existing Tag  (Since version 0.9.0.RC3)
+### :heavy_check_mark: Searching an existing Tag  (Since version 0.9.0.RC3)
 1. Type a tag name in the input box on Tag Palette on your right side.
     - The input box is located on the right side of the trashcan icon.
 1. No full name is necessary. Just a couple of initial spellings (case insensitive) for the name will bring up autocomplete UI.
@@ -37,7 +37,7 @@
     - You can bring up all the Fragments for the tag by pressing ENTER key from the input box.
     - You can clear the tag name from the input box by pressing ESC key.
 
-###### Trashing a Tag
+### :heavy_check_mark: Trashing a Tag
 1. Right click on the tag you'd like to edit.
 1. Click _**Trash**_.
 1. Click OK button on the confirm dialog
@@ -45,7 +45,7 @@
     - But the tag itself will remain.
   - If the tag contains no Fragment, the tag will disappear from the storage.
 
-###### Tag Information (Since version 0.9.0.RC4)
+### :heavy_check_mark: Tag Information (Since version 0.9.0.RC4)
 1. Right click on the tag you'd like to check out.
 1. Click _**Info**_.
   - This will bring up **Tag Info dialog**.
@@ -55,8 +55,8 @@
 1. The number of Fragments is shown at the next to the tag name;
   - For example, _civilizer [ 22 (27) ]_ indicates that:
         - the tag named "civilizer" has 22 Fragments associated with it.
-        - But, it has 27 Fragments by considering all of its descendant tags.
+        - However, it has 27 Fragments when all of its descendant tags are considered.
 
 
 * * *
-> [Tip] You can also perform the above operations for tag icons located on other areas such as Fragment headers.
+> [Tip] You can also perform the above operations for tag icons located in other areas such as Fragment headers.
