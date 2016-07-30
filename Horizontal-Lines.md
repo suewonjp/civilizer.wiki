@@ -1,0 +1,8 @@
+Horizontal Lines:
+
+    * * *
+    - - -
+
+##### Output:
+* * *
+- - -
