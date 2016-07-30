@@ -1,4 +1,4 @@
-In Civilizer, a Tag is a metadata assigned to each Fragment and it lets you know what property that Fragment has or what category it belongs to.
+In Civilizer, a Tag is a metadata assigned to each [Fragment](Fragment) and it lets you know what property that Fragment has or what category it belongs to.
 
 > [Notice] Every Fragment has to be tagged with at least one tag.    
 > As a rule, Civilizer does not allow non-tagged Fragments.    
