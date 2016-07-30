@@ -3,7 +3,7 @@
  - and a different [Private Home Directory (PHD)](private-home-directory) path 
  - and [different options specified in each "app-options.properties"](application-options-for-civilizer) file under each Private Home. 
 
-### Using a command prompt
+### :heavy_check_mark: Using a command prompt
 - Windows Users:
  - run-civilizer.bat
     - -help, -h, -? : Show help message
@@ -19,7 +19,7 @@
  - This will start Civilizer with the port number 12345 and PHD of "/Users/my-user-name/cvz-home"
  - That means you need to access Civilizer at the URL `http://localhost:12345/civilizer/app/home`
 
-### Using Jetty Runner
+### :heavy_check_mark: Using Jetty Runner
 - Run the following command from the command line at the root of the installation directory
   - java **-Dcivilizer.private_home_path=[your-private-home-path]** -jar extra/lib/jetty-runner.jar --config jetty.xml **--port [your-port-number]** --path /civilizer civilizer
 
