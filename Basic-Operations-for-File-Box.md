@@ -1,4 +1,4 @@
-###### Uploading a File
+### :heavy_check_mark: Uploading a File
 1. Right click anywhere on the empty space in File Box ( located on the right side bar ).
 1. Click _**Upload File**_ from the context menu.
 1. The **Upload Dialog** will appear.
@@ -9,28 +9,27 @@
  - Then **OK** button will appear at the bottom with some _shake animation_.
 1. Click the OK button.
 
-###### Inserting a link to a File into a Fragment
+### :heavy_check_mark: Inserting a link to a File into a Fragment
 This operation can be performed with a simple **Drag & Drop**.
-The Fragment that you want to have a link to a file needs to be in edit mode.
 
-1. Open [Fragment Editor](Fragment-Editor) to edit the Fragment that you want to have a link to a file.
+1. Open [Fragment Editor](Fragment-Editor) to edit the Fragment that you want to hold a link to the target file.
 1. Grab the target file in File Box with your mouse.
-1. Drag and drop it to the content textarea in Fragment Editor.
+1. Drag and drop it to the content area (textarea elemnt) in Fragment Editor.
 1. A [Civilizer Custom Markup Command](Civilizer-Custom-Markup-Commands) will be generated at the place where the caret was located.
-1. After saving the Fragment, you can see a link to the file generated.
+1. After saving the Fragment, you can see a link to the file generated. (If the file is an image, the image will be shown instead of link)
 1. What will happen by clicking the link depends on:
   - the type of file.
   - behavior of your browser specified for that type of file. (mostly downloading)
 
 * * *
 
-###### Renaming a File/Folder
+### :heavy_check_mark: Renaming a File/Folder
 1. Right click on the file/folder you'd like to rename.
 1. A dialog appears.
 1. Rename it.
 1. Click OK.
 
-###### Moving a File/Folder
+### :heavy_check_mark: Moving a File/Folder
 1. Right click on the file/folder you'd like to move.
 1. A Move Dialog appears.
 1. Select the destination folder.
@@ -40,11 +39,11 @@ The Fragment that you want to have a link to a file needs to be in edit mode.
   - When moving a folder, all of its sub folders and files will be moved.
 1. Click OK.
 
-###### Deleting a File/Folder
+### :heavy_check_mark: Deleting a File/Folder
 1. Right click on the file/folder you'd like to delete.
 1. Click OK on the confirm dialog.
 
-###### File Info (Since 0.9.0.RC4)
+### :heavy_check_mark: File Info (Since 0.9.0.RC4)
 1. Right click on the file/folder you'd like to check out.
 1. This will bring up the information window for the file/folder.
   - You have a path to the file/folder at the top.
@@ -54,7 +53,7 @@ The Fragment that you want to have a link to a file needs to be in edit mode.
       - By clicking the link, all Fragments linked with that file will be fetched.
   - If the file is a image format that Civilizer recognizes, then the window will display the image.
 
-###### Limitations of File Box
+### :heavy_check_mark: Limitations of File Box
 1. You can't update any of existing files in File Box through Civilizer UI interface.
   - When you try to upload a file to the location where a file with the same name already has been placed, an error will occur.
   - You can do either of the following workarounds:
