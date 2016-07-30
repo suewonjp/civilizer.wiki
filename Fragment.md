@@ -1,10 +1,10 @@
-###### What is a Fragment?
+### What is a Fragment?
 **Fragment** is a unit of data Civilizer manages for you.  
 
 > [Notice] The overall concept and idea of Fragment have been borrowed from [Piggydb](http://piggydb.jp/en/d/1#r23 "").   
 
 * * *
-###### Examples of Fragment
+### Examples of Fragment
 For instance, following things can be Fragments:
 - knowledge/expertise for your job
 - temporary memo/notes
@@ -19,14 +19,14 @@ For instance, following things can be Fragments:
 What you are reading right now is a Fragment too.
 
 * * *
-###### Content of a Fragment.
+### Content of a Fragment.
 - Fragments contain text mostly, but it can contain any format of data current Web technology (and your particular web browser) can deal with such as hyper links, images, videos, audio, etc.
 - You can edit a Fragment in Markdown markup language 
  - Refer to **Civilizer Markdown Syntax** section of the right side bar
 - Also Civilizer has its own [Custom Markup Commands](Custom-Markup-Commands) to provide some unique functionalities  and accomplish some of application-specific needs.
 
 * * *
-###### Recommendations in editing and managing a Fragment:
+### Recommendations in editing and managing a Fragment:
 - Keep it as concise as possible.
   - If a Fragment gets too big, divide it into several smaller ones and relate them.
 - Attach meaningful tags.
