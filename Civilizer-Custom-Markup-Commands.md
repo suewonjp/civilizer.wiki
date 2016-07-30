@@ -1,6 +1,6 @@
 **Civilizer Custom Markup Commands** provide some extended functionalities for some unique but useful use cases that Markdown doesn't support.
 
-##### Syntax
+### :heavy_check_mark: Syntax
 The syntax is either of the following. ( The syntax form has been burrowed from [Piggydb](http://piggydb.jp/en/d/1#r23) )
 * {{[ command name ] target text ... }}
 * {{{[ command name ] target text ... }}}
@@ -9,7 +9,7 @@ Text inside [ ] denotes name of the command and the command will apply to any co
 
 * * *
 
-- **Colorizing Commands**
+### :heavy_check_mark: Colorizing Commands
  - These commands can be used to colorize any text inside it.
  - In [Fragment Editor](Fragment-Editor), when you hover on the toolbar menu located on the far right, a colorful drop down menu will appear.
    - Just clicking one of them is equivalent to manually typing a corresponding command (illustrated below).
@@ -27,7 +27,8 @@ Text inside [ ] denotes name of the command and the command will apply to any co
    - &#123;&#123;[st] ... &#125;&#125;
  - **Underline and Bold**
    - &#123;&#123;[usb] ... &#125;&#125;
-- **Linking Commands**
+
+### :heavy_check_mark: Linking Commands
  - **Link to a Fragment**
      - &#123;&#123;[frgm] Fragment-ID ... &#125;&#125;
      - This command can be inserted via the toolbar menu in the Fragment Editor.
@@ -41,13 +42,14 @@ Text inside [ ] denotes name of the command and the command will apply to any co
     - Manually typing this command doesn't make sense.
     - You should use a dedicated **Drag & Drop** functionality to insert the command.
       - Refer to the section of **Inserting a link to a File into a Fragment** on [Basic Operations For File Box](Basic-Operations-for-File-Box).
-- **Embedding Command**
+
+### :heavy_check_mark: Embedding Command
  - &#123;&#123;[frgm-embed] Fragment-ID ... &#125;&#125;
  - This command embeds the content of the Fragment denoted by the ID.
  - Currently, no UI is provided for the command.
  - **Don't embed a Fragment into the same Fragment (recursively)!!!** 
    - The resulting behavior is undefined but possibly will crash your browser or make it not responding.
-- **Inline HTML Commands**
+### :heavy_check_mark: Inline HTML Commands
  - Markdown basically accepts any HTML tags, however, Civilizer is blocking this feature for various reasons.
  - Civilizer provides Inline HTML Commands as follow and they will let the browser interpret HTML code inside them.
      - For inserting **inline element (such as `<span>`)** HTMLs (double curly braces) : &#123;&#123;[html] ... HTML ... &#125;&#125;
@@ -60,7 +62,7 @@ Text inside [ ] denotes name of the command and the command will apply to any co
 - `<html>, <head>, <body>, <link>, <script>`  
 
 
-- **How to input LITERAL CURLY BRACES** (since 0.9.0.RC5)
+### :heavy_check_mark: How to input LITERAL CURLY BRACES** (since 0.9.0.RC5)
  - As you see, double or triple curly braces have a significant role for Custom Markup Commands. This will be a problem when you want to insert literal double or triple curly braces.
  - Say, you want to insert **{{ hello }}** literally.
      - One option is, just be patient with single braces like **{ hello }**. :-)
