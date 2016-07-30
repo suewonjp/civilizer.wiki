@@ -30,3 +30,6 @@ Those buttons are visible all the time.
   - Bottom section in gray color where Preview and Save buttons are located.
 - You can resize the editor.
 - You can quickly minimize/restore the editor by double clicking on its title bar.
+
+
+Read [Editing Content on Fragment Editor](Editing-Content-on-Fragment-Editor) for how to create or edit your content enjoyably
