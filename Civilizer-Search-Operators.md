@@ -88,7 +88,7 @@ These operators may be appended to the tail of a word (with slash) and let you c
 > - You can always combine two or more of these operators.    
 >    - ex) **Down/bc** will match **Download** or **Downside** ( WON'T match download either UpsideDown )
 > - /b, /e, /w operators are supposed to be used with words consisting of **alphanumeric** characters and **underscore**( _ ) only.
->   - When you search with phrases containing non-alphanumeric characters (such as (,),#,$,@, etc. --- except an underscore), don't use these operators.
+>   - Do not use any of these operators when your search word contains non-alphanumeric characters (such as (,),#,$,@, etc. --- except an underscore)
 
 * * *
 The above example of search phrase _**"big data"/c tag:databases**_ will match Fragments that satisfy the following conditions at the same time:   
