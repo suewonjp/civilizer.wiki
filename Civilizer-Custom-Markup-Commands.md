@@ -66,7 +66,7 @@ Text inside [ ] denotes name of the command and the command will apply to any co
  - As you see, double or triple curly braces have a significant role for Custom Markup Commands. This will be a problem when you want to insert literal double or triple curly braces.
  - Say, you want to insert **{{ hello }}** literally.
      - One option is, just be patient with single braces like **{ hello }**. :-)
-     - If you insist that you need double braces, then just type `&#125;&#125;` for double closing curly braces. ( `&#125;&#125;&#125;` for triple closing curly braces. ) Type open curly braces as they are.
+     - If you insist on using double braces, then just type `&#125;&#125;` for double closing curly braces. ( `&#125;&#125;&#125;` for triple closing curly braces. ) Type open curly braces as they are.
      - So, to insert **{{ hello }}**, you need to type **{{ hello `&#125;&#125;`**
 
   
