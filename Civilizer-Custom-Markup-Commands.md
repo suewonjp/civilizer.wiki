@@ -1,6 +1,6 @@
 **Civilizer Custom Markup Commands** provide some extended functionalities for some unique but useful use cases that Markdown doesn't support.
 
-### :heavy_check_mark: Syntax
+### :heavy_check_mark: Basic Syntax
 The syntax is either of the following. ( The syntax form has been burrowed from [Piggydb](http://piggydb.jp/en/d/1#r23) )
 * {{[ command name ] target text ... }}
 * {{{[ command name ] target text ... }}}
