@@ -14,18 +14,20 @@ Each of menus is as follows:  (From left to right)
  - Opens [Search Dialog](basic-operations-for-search-dialog)
 - **Previous Page Button**
  - Navigates to the previous page.
- - This button is visible only when it is necessary.
 - **Next Page Button** 
  - Navigates to the next page.
- - This button is visible only when it is necessary.
 - **Home Button** 
  - Fetches all the Fragments.
- - This will be the default state whenever you start or refresh the application.
+ - Whenever you start or refresh whole application, all the Fragments will be fetched by default.
 - **Empty Panel Button** (Since version 0.9.0.RC2)
  - Empties the Panel, which means clearing all Fragments on the Panel.
  - This button is invisible when the panel contains no Fragment.
 - **Sort Button** 
  - Opens Sort Options Dialog
+
+![Sort Options Dialog](http://suewonjp.github.io/civilizer/img/screenshots/wiki/sort-dlg.png)  
+**Figure 2. Sort Options Dialog**
+
 - **Fragment Scale Slider**
  - Tunes how many Fragments are visible within the screen. 
  - Moving the slider button to the far left will show as many Fragments as possible in the screen by reducing size of an individual Fragment.
