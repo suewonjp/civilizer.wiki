@@ -1,3 +1,4 @@
+### Limitation
 The | character ( which is used to format tables ) is not [escapable by backslash](Backslash-escapes) in Civilizer. 
 
 For instance, the following table **won't** be rendered correctly in Civilizer. 
@@ -9,7 +10,8 @@ AND  | OR
 ```
 
 * * *
-**[Solution]** You can use an _**HTML entity number**_ `&#124;` for the literal |.
+### Workaround
+You can use an _**HTML entity number**_ `&#124;` for the literal |.
 
 ##### Input:  
 
