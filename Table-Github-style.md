@@ -18,3 +18,9 @@
 |be          |be           |be      
 |left        |right        |center    
 |aligned     |aligned      |aligned
+
+
+* * *
+In Civilizer, inserting literal **|** character inside table cells might be tricky.
+
+Refer to [this](How-to-insert-a-literal-%7C-character-inside-table-cells) for the workaround.
