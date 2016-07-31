@@ -1,12 +1,14 @@
-    > Email-style angle brackets  
-    > are used for blockquotes.
-    > > And, they can be nested.
-    >
-    > * You can quote a list.
-    > * Etc.
+```markdown
+> Email-style angle brackets  
+> are used for blockquotes.
+> > And, they can be nested.
+>
+> * You can quote a list.
+> * Etc.
+```
 
 * * *
-##### Output:
+### 👓 Output:
 
 > Email-style angle brackets  
 > are used for blockquotes.

@@ -1,11 +1,11 @@
-```
-    First Header  | Second Header
-    ------------- | -------------
-    Content Cell  | Content Cell
-    Content Cell  | Content Cell
+```markdown
+First Header  | Second Header
+------------- | -------------
+Content Cell  | Content Cell
+Content Cell  | Content Cell
 ```
 
-##### Output:
+### 👓 Output:
 First Header  | Second Header
 ------------- | -------------
 Content Cell  | Content Cell

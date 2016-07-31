@@ -1,11 +1,13 @@
-    **bold** or __bold__
+```markdown
+**bold** or __bold__
 
-    *italic* or _italic_
+*italic* or _italic_
 
-    ***bold_and_italic*** or ___bold_and_italic___ 
+***bold_and_italic*** or ___bold_and_italic___ 
+```
 
 * * *
-##### Output:
+### 👓 Output:
 
 **bold** or __bold__
 

@@ -1,8 +1,8 @@
-Horizontal Lines:
+```markdown
+* * *
+- - -
+```
 
-    * * *
-    - - -
-
-##### Output:
+### 👓 Output:
 * * *
 - - -

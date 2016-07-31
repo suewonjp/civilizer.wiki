@@ -1,3 +1,4 @@
+```markdown
 End a line with two or more spaces to break lines manually:  
 ( :black_small_square: denotes a space character for the below examples )
 
@@ -6,9 +7,10 @@ So the next line will break like this;
 
 Without spaces at the end,  
 it won't break at all.
+```
 
 * * *
-##### Output:
+### 👓 Output:
 This line has two spaces at the end,    
 So the next line will break like this;
 
@@ -24,7 +26,7 @@ it won't break at all.
 > `######` Note the above blank line  
 >           
 > * * *  
-> ##### Output:  
+> ### 👓 Output:
 > ###### This line is followed by a blank line
 > &nbsp;    
 > ###### Note the above blank line  

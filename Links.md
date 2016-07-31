@@ -1,21 +1,33 @@
-    Inline style:  [text](URL "optional title")  
+### :heavy_check_mark: Inline style:  
 
-    Example:  
-      Go to [Google](http://www.google.com "Google Page")
+```markdown
 
-##### Output:
+[text](URL "optional title")  
+
+Example:  
+  Go to [Google](http://www.google.com "Google Page")
+```
+
+### 👓 Output:
 Go to [Google](http://www.google.com "Google Page")
+
 * * *
-    Reference style: [text][label]
-    Then, anywhere else in the doc, define the links like so:
-        [label]: URL "optional title"
+### :heavy_check_mark: Reference style: 
 
-    Example:  
-      Go to [Google][0]
+```markdown
 
-      [0]: http://www.google.com
+[text][label]
 
-##### Output:
+Then, anywhere else in the doc, define the links like so:
+    [label]: URL "optional title"
+
+Example:  
+  Go to [Google][0]
+
+  [0]: http://www.google.com
+```
+
+### 👓 Output:
 Go to [Google][0]
 
 
