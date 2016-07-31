@@ -1,5 +1,8 @@
 Fragments can be edited with Fragment Editor which is basically an extended Markdown editor.
 
+![Fragment Editor](http://suewonjp.github.io/civilizer/img/screenshots/fragment-editor.png)  
+Figure 1. Fragment Editor
+
 ### :heavy_check_mark:  Trigger the Fragment Editor for a new Fragment
 Click a button with a plus (+) symbol at the upper-left corner or bottom-left corner of the screen.  
 Those buttons are visible all the time.
