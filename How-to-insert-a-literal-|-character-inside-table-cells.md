@@ -1,6 +1,6 @@
-The | character is used to format tables, but it is not [escapable by backslash](Backslash-escapes) in Civilizer. 
+The | character ( which is used to format tables ) is not [escapable by backslash](Backslash-escapes) in Civilizer. 
 
-For instance, the following table **won't** be rendered correctly in Civilizer
+For instance, the following table **won't** be rendered correctly in Civilizer. 
 
 ```markdown
 AND  | OR
