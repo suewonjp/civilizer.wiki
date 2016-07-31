@@ -10,9 +10,12 @@
   - Also note that a new Tag will be created and stored in the database after you save the Fragment.
 
 ### :heavy_check_mark: Creating a Tag
-- Click the tag icon ( with a plus (+) symbol ) on Tag Palette on your right side.
+- Click the tag icon ( with a plus (+) symbol ) on Tag Palette on the right sidebar.
   - A _**Tag Editor**_ will appear.
   - Refer to **Editing a Tag** section for operations of Tag Editor.
+
+![Tag Palette](http://suewonjp.github.io/civilizer/img/screenshots/wiki/tag-palette.png)  
+**Figure 1. Tag Palette**
 
 ### :heavy_check_mark: Editing a Tag
 1. Right click on the tag you'd like to edit.
@@ -28,7 +31,7 @@
       1. When you have too many tags to select from, just type a portion of the name in the input box to filter out to a few, which will be easier to pick from.
 
 ### :heavy_check_mark: Searching an existing Tag  (Since version 0.9.0.RC3)
-1. Type a tag name in the input box on Tag Palette on your right side.
+1. Type a tag name in the input box on Tag Palette.
     - The input box is located on the right side of the trashcan icon.
 1. No full name is necessary. Just a couple of initial spellings (case insensitive) for the name will bring up autocomplete UI.
 1. Choose what you look for from the list by pressing ENTER key or mouse click.
