@@ -19,7 +19,7 @@ When the Search Dialog appears, you will find vertically placed tabs sitting on 
 - _**Quick Search (Default)**_
   - This tab has only one text input element.
   - Just type search phrase you'd like and press Enter or click the submit button below.
-  - You can specify your search phrase in a more detailed way using [Civilizer Search Operators](Civilizer-Search-Operators).
+  - You can specify more advanced search phrase using [Civilizer Search Operators](Civilizer-Search-Operators). 
 
 ![Quick Search Tab](http://suewonjp.github.io/civilizer/img/screenshots/wiki/search-dlg-quick.png)  
 **Figure 1. Quick Search Tab**
