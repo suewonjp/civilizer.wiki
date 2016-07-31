@@ -18,9 +18,9 @@ Each of menus (in left to right order) is as follows:
 - **Home Button** 
  - Fetches all the Fragments.
  - This will be the default state whenever you start or refresh the application.
-- **Empty Panel Button** (from version 0.9.0.RC2)
+- **Empty Panel Button** (Since version 0.9.0.RC2)
  - Empties the Panel, which means clearing all Fragments on the Panel.
- - This button will be invisible when the panel has no Fragment from the first place.
+ - This button is invisible when the panel contains no Fragment.
 - **Sort Button** 
  - Opens Sort Options Dialog
 - **Fragment Scale Slider**
