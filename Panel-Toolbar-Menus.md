@@ -11,7 +11,7 @@ Each of menus is as follows:  (From left to right)
 - **New Fragment Button** 
  - Opens [Fragment Editor](Fragment-Editor) for creating and editing a new Fragment.
 - **Search Button** 
- - Opens Search Dialog
+ - Opens [Search Dialog](basic-operations-for-search-dialog)
 - **Previous Page Button**
  - Navigates to the previous page.
  - This button is visible only when it is necessary.
