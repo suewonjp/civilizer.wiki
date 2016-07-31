@@ -9,7 +9,7 @@ AND  | OR
 ```
 
 * * *
-**[Solution]** You can use an _**HTML entity number**_ {{[clr-b] `&#124;` }} for the literal |.
+**[Solution]** You can use an _**HTML entity number**_ `&#124;` for the literal |.
 
 ##### Input:  
 
