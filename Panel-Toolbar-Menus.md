@@ -1,7 +1,10 @@
 Each of [Panels](Panels) has its own **Panel Toolbar**.  
-This toolbar will be always visible unless the owner Panel gets toggled off.
+This toolbar will be always visible unless the owner Panel gets toggled off. ( [NOTE] Later versions of Civilizer hide the toolbar, but bring your cursor to the bottom of the panel will make it appear )
 
-Each of menus (in left to right order) is as follows: 
+![Panel Toolbar](http://suewonjp.github.io/civilizer/img/screenshots/wiki/panel-toolbar.png)  
+**Figure 1. Panel Toolbar**
+
+Each of menus is as follows:  (From left to right)
 - **Fragment Selection Checkbox**
  - Selects or deselects all Fragments on the Panel.
  - Selected Fragments will appear on Selection Box on the sidebar.
