@@ -80,10 +80,10 @@ These operators may be appended to the tail of a word (with slash) and let you c
   - will return results not matching the pattern.
   - ex) **android/-** will match **any word not containing android** 
 - /h
-  - Tag Hierarchy;
+  - Considering Tag Hierarchy;
   - will work only with Tag Category Operators ( such as **:tag** or **:anytag** ).
-  - will consider each Tag's hierarchy when performing searches.
-  - ex) **tag:business/h** will match any **Fragment tagged by a tag 'business' or any of its descendant tags**
+  - will match each descendant of the tag as well as the tag itself.
+  - ex) **tag:business/h** will match any **Fragment associated with a tag 'business' or any of its descendant tags**
 
 > - You can always combine two or more of these operators.    
 >    - ex) **Down/bc** will match **Download** or **Downside** ( WON'T match download either UpsideDown )
