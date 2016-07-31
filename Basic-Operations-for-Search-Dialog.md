@@ -13,7 +13,8 @@
 
 * * *
 ### :heavy_check_mark: Types of Search 
-When the Search Dialog appears, you will find vertically placed tabs sitting on the dialog.  
+Search buttons are located on the page header or [panel toolbars](panel-toolbar-menues), but pressing the shortcut **Control + Shift + Space** will show you the Search Dialog most quickly.  
+When the Search Dialog appears, you will find vertically placed tabs sitting on the dialog.
 
 - _**Quick Search (Default)**_
   - This tab has only one text input element.
