@@ -1,8 +1,12 @@
 ### :heavy_check_mark: Exporting Data when Civilizer is online
-1. Click on the man icon at the top-right corner.
+1. Click on the _**man**_ icon at the top-right corner. (See the figure below)
+1. The User Menu will appear.
 1. Click **Export Data**. 
 1. Type your login password and press ENTER.
 1. Download the file by clicking the download button.
+
+![User Menu](http://suewonjp.github.io/civilizer/img/screenshots/wiki/user-menu.png)  
+**Figure 1. User Menu**
 
 ### :heavy_check_mark: Importing Data when Civilizer is online
 > [NOTE] **This functionality is not currently supported on Windows due to some technical limitation**.    
