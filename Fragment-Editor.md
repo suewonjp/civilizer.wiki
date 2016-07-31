@@ -1,7 +1,4 @@
-Fragments can be edited with Fragment Editor which is basically an extended Markdown editor.
-
-![Fragment Editor](http://suewonjp.github.io/civilizer/img/screenshots/wiki/fragment-editor.png)  
-**Figure 1. Fragment Editor**
+Fragments can be edited with _**Fragment Editor**_ which is basically an extended Markdown editor.
 
 ### :heavy_check_mark:  Trigger the Fragment Editor for a new Fragment
 Click a button with a plus (+) symbol at the upper-left corner or bottom-left corner of the screen.  
@@ -14,6 +11,10 @@ Those buttons are visible all the time.
 1. Then click _**Edit**_.  
 
 ### :heavy_check_mark:  The editor consists of the following user interface components (in a top to bottom order)
+
+![Fragment Editor](http://suewonjp.github.io/civilizer/img/screenshots/wiki/fragment-editor.png)  
+**Figure 1. Fragment Editor Layout**
+
 1. Input for a Fragment Title
 1. Input for Tag names
  - _**Multiple Tag names should be comma-separated.**_
