@@ -61,26 +61,26 @@ You can always combine two or more of these operators.
 These operators may be appended to the tail of a word (with slash) and let you control specific match requirements for that word.  
 
 - /c
-  - Case Sensitive
+  - Case Sensitive;
   - ex) "Big Data"/c will match **Big Data NOT big data**
 - /w
-  - Whole Word
+  - Whole Word;
   - ex) **device/w** will match **device NOT devices**
 - /b
-  - Beginning with
+  - Beginning with;
   - ex) **html/b** will match **html or html5 NOT xhtml**
 - /e
-  - Ending with
+  - Ending with;
   - ex)**mail/e** will match **email or Gmail NOT mails**
 - /r
-  - Regular Expression
+  - Regular Expression;
   - ex) **https?/r** will match **http or https or https:// NOT ftp**
 - /-
   - Inverse; 
   - will return results not matching the pattern.
   - ex) **android/-** will match **any word not containing android** 
 - /h
-  - Considering Tag Hierarchy
+  - Tag Hierarchy;
   - will work only with Tag Category Operators ( such as **:tag** or **:anytag** ).
   - will consider each Tag's hierarchy when performing searches.
   - ex) **tag:business/h** will match any **Fragment tagged by a tag 'business' or any of its descendant tags**
