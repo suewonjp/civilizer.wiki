@@ -4,16 +4,14 @@
  - and [different options specified in each "app-options.properties"](application-options-for-civilizer) file under each Private Home. 
 
 ### :heavy_check_mark: Using a command prompt
-- Windows Users:
- - run-civilizer.bat
+- run-civilizer.bat ( Windows Users )
+- run-civilizer.sh ( Other OS Users )
+- Options
     - -help, -h, -? : Show help message
     - -port number : Specify port number
     - -home path : Specify Private Home Directory
-- Other OS Users:
- - run-civilizer.sh
-    - -help, -h, -? : Show help message
-    - -port number : Specify port number
-    - -home path : Specify Private Home Directory
+    - -cleanStart : Start the app with a clean empty DB (Since version 0.9.0.RC5)
+	 - ⚠️ Your previous data will be all gone. Make a backup first!
 - Example:
  - run-civilizer.sh **-port 12345** **-home "/Users/my-user-name/cvz-home"**
  - This will start Civilizer with the port number 12345 and PHD of "/Users/my-user-name/cvz-home"
@@ -22,5 +20,6 @@
 ### :heavy_check_mark: Using Jetty Runner
 - Run the following command from the command line at the root of the installation directory
   - java **-Dcivilizer.private_home_path=[your-private-home-path]** -jar extra/lib/jetty-runner.jar --config jetty.xml **--port [your-port-number]** --path /civilizer civilizer
+  - You cannot use -cleanStart option when you use Jetty Runner 
 
-> When you specify a different PHD, ensure that its path is absolute.  
+> ⚠️ When you specify a different PHD, ensure that its path is absolute.  
