@@ -20,6 +20,5 @@
 ### :heavy_check_mark: Using Jetty Runner
 - Run the following command from the command line at the root of the installation directory
   - java **-Dcivilizer.private_home_path=[your-private-home-path]** -jar extra/lib/jetty-runner.jar --config jetty.xml **--port [your-port-number]** --path /civilizer civilizer
-  - You cannot use -cleanStart option when you use Jetty Runner 
 
 > ⚠️ When you specify a different PHD, ensure that its path is absolute.  
