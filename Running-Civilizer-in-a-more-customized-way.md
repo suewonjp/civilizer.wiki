@@ -7,12 +7,12 @@
 - run-civilizer.bat ( Windows Users )
 - run-civilizer.sh ( Other OS Users )
 - Options
-    - These are all **optional** parameters.
     - -help, -h, -? : Show help message
     - -port number : Specify port number
     - -home path : Specify Private Home Directory
     - -cleanStart : Start the app with a clean empty DB (Since version 0.9.0.RC5)
 	 - ⚠️ Your previous data will be all gone. Make a backup first!
+    - These are all **optional** parameters.
 - Example:
  - run-civilizer.sh **-port 12345** **-home "/Users/my-user-name/cvz-home"**
  - This will start Civilizer with the port number 12345 and PHD of "/Users/my-user-name/cvz-home"
