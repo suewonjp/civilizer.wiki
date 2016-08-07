@@ -7,6 +7,7 @@
 - run-civilizer.bat ( Windows Users )
 - run-civilizer.sh ( Other OS Users )
 - Options
+    - These are all **optional** parameters.
     - -help, -h, -? : Show help message
     - -port number : Specify port number
     - -home path : Specify Private Home Directory
