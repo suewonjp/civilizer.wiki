@@ -8,8 +8,8 @@
 - run-civilizer.sh ( Other OS Users )
 - Options
     - -help, -h, -? : Show help message
-    - -port number : Specify port number
-    - -home path : Specify Private Home Directory
+    - -port _number_ : Specify port number
+    - -home _path_ : Specify Private Home Directory
     - -cleanStart : Start the app with a clean empty DB (Since version 0.9.0.RC5)
 	 - ⚠️ Your previous data will be all gone. Make a backup first!
     - **These are all optional parameters**
