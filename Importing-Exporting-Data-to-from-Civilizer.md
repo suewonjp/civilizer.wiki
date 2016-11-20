@@ -41,3 +41,86 @@ You will find the following script files at the root of your Civilizer installat
 >  - Run import-data.sh or import-data.bat (on Windows) without an option.
 >    - This will import data from the predefined location.
 >  - Alternatively, run **import-data.sh -from path/to/location** or **import-data.bat -from c:\path\to\location** (on Windows) to specify where to import the data from.
+
+### :heavy_check_mark: Export Data to .CSV File
+You can use [cvzdata2csv.sh](https://github.com/suewonjp/civilizer/blob/master/tools/data-management/cvzdata2csv.sh) to export data into .CSV files. (Since 0.9.0.RC6) 
+
+> For now, this functionality is provided as a Bash script, which means it may be inconvenient for Windows users. (Sorry...)  
+> Windows users can use this script using Cygwin (Babun is recommended) or Windows 10 Bash or Git for Windows.  
+
+    Synopsis : cvzdata2csv.sh -from [Civilizer DB file] -to [Output dir] table0 table1 ...
+
+    -from path    : Specify ABSOLUTE PATH to Civilizer Database File (.h2.db);
+                  : If not specified, it is assumed to be ~/.civilizer/database/civilizer
+    -to path      : Specify ABSOLUTE PATH to Output Directory;
+                  : If not specified, it is assumed to be the Current Working Directory
+    table ...     : [REQUIRED] Specify Name of Tables to Export; (multiple tables are accepted)
+                  : Following tables are available (case insensitive)
+                    FILE
+                    FRAGMENT
+                    FRAGMENT2FRAGMENT
+                    GLOBAL_SETTING
+                    TAG
+                    TAG2FRAGMENT
+                    TAG2TAG
+
+        EXAMPLE   : cvzdata2csv.sh -from ~/.civilizer/database/civilizer -to ~/tmp fragment tag tag2fragemnt
+
+    -help, -h, -? : Show this message
+
+For now, this script requires you to explicitly specify name of DB tables to export; Most of the time, DB tables you likely have interest in are the following;
+
+* FRAGMENT
+ * This table represents [Fragment](fragment) data
+* TAG
+ * This table represents [Tag](tag) data
+* FILE
+ * This table represents items in [File Box](file-box)
+
+### :heavy_check_mark: Export Data to .CSV File
+You can use [cvzdata2csv.sh](https://github.com/suewonjp/civilizer/blob/master/tools/data-management/cvzdata2csv.sh) to export data into .CSV files. (Since 0.9.0.RC6) 
+
+> For now, this functionality is provided as a Bash script, which means it may be inconvenient for Windows users. (Sorry...)  
+> Windows users can use this script using Cygwin (Babun is recommended) or Windows 10 Bash or Git for Windows.  
+
+    Synopsis : cvzdata2csv.sh -from [Civilizer DB file] -to [Output dir] table0 table1 ...
+
+    -from path    : Specify ABSOLUTE PATH to Civilizer Database File (.h2.db);
+                  : If not specified, it is assumed to be ~/.civilizer/database/civilizer
+    -to path      : Specify ABSOLUTE PATH to Output Directory;
+                  : If not specified, it is assumed to be the Current Working Directory
+    table ...     : [REQUIRED] Specify Name of Tables to Export; (multiple tables are accepted)
+                  : Following tables are available (case insensitive)
+                    FILE
+                    FRAGMENT
+                    FRAGMENT2FRAGMENT
+                    GLOBAL_SETTING
+                    TAG
+                    TAG2FRAGMENT
+                    TAG2TAG
+
+        EXAMPLE   : cvzdata2csv.sh -from ~/.civilizer/database/civilizer -to ~/tmp fragment tag tag2fragemnt
+
+    -help, -h, -? : Show this message
+
+For now, this script requires you to explicitly specify name of DB tables to export; Most of the time, DB tables you likely have interest in are the following;
+
+* FRAGMENT
+ * This table represents [Fragment](fragment) data
+* TAG
+ * This table represents [Tag](tag) data
+* FILE
+ * This table represents items in [File Box](file-box)
+
+#### Example
+
+- Your database file is located at ~/cvz/db/mydb.h2.db
+ - You can omit .h2.db or specify it
+- You want the output .CSV file to be written to the current working directory
+- You want to extract all of your Fragment data
+- Then, run command as follows;
+
+        cvzdata2csv.sh -from ~/cvz/db/mydb fragment       
+        
+
+ 
