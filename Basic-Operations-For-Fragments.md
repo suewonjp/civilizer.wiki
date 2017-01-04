@@ -67,6 +67,7 @@ You can bookmark a Fragment that you think you access relatively more frequently
 
 ### :heavy_check_mark: Selecting a Fragment
 You can select Fragments by checking the checkbox which is the leftmost component on each Fragment's header.  
+( Since 0.9.0.RC6, you can select them by dragging and dropping a Fragment header into the Selection Box. ) 
 - By selecting a Fragment, it will appear on the Selection Box on your right side.
 - By unchecking the checkbox, the Fragment will disappear from the Selection Box.
  - Alternatively, you can make all selected Fragments disappear from the Selection Box at once:
