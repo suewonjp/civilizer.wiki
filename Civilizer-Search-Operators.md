@@ -52,7 +52,7 @@ You can always combine two or more of these operators.
 > **Note that a colon (:) has a significant meaning for Civilizer Search Operators**  
 > If your search phrase happens to have a colon **literally**, wrap it with double quotation marks (") such as **"some-keyword:"**.  
 > 
-> **[ Shorter forms ( Since 0.9.0.RC6) ]**  
+> **[ Shorter forms (Since 0.9.0.RC6) ]**  
 > You can use shorter forms of operators to save some typing;  
 >> tag: => t: title: => ti: text: => te:
 >> any: => a: anytag: => at: anytitle: => ati: anytext: => ate:  
