@@ -54,7 +54,7 @@ You can always combine two or more of these operators.
 > 
 > **[ Shorter forms (Since 0.9.0.RC6) ]**  
 > You can use shorter forms of operators to save some typing;  
->> tag: => t: title: => ti: text: => te:
+>> tag: => t: title: => ti: text: => te:  
 >> any: => a: anytag: => at: anytitle: => ati: anytext: => ate:  
 >
 > **[ Search considering Tag Hierarchy ]**  
