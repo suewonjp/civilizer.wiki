@@ -8,18 +8,19 @@
 ![User Menu](http://suewonjp.github.io/civilizer/img/screenshots/wiki/user-menu.png)  
 **Figure 1. User Menu**
 
-### :heavy_check_mark: Importing Data when Civilizer is online
-> [NOTE] **This functionality is not currently supported on Windows due to some technical limitation**.    
-> Use Offline data import as described below.
+### :heavy_check_mark: ~~Importing Data when Civilizer is online~~ (_DEPRECATED & REMOVED_)
+> [NOTE] **This functionality has been _DEPRECATED and REMOVED_ ( Since 0.9.0.RC6 )**  
+> **Use Offline data import** as described below.  
+> ~~[NOTE] This functionality is not currently supported on Windows due to some technical limitation.~~   
 
-1. Click on the man icon at the top-right corner.
-1. Click **Import Data**.
-1. Type your login password and press ENTER.
-1. Upload the file you'd like to import.
- - _**The file to import should be what Civilizer would've exported earlier.**_
- - **[CAUTION!!!]** Unless you make a backup of it, your current data will completely disappear at the time of clicking OK button on the file upload dialog of your browser.
-    - If you have made no backup copy of the current data at all, it would be recommended that you make one by exporting the current data somewhere before importing any data. 
-1. Click the button saying "Refresh Page" to reflect the importing.
+1. ~~Click on the man icon at the top-right corner.~~
+1. ~~Click **Import Data**.~~
+1. ~~Type your login password and press ENTER.~~
+1. ~~Upload the file you'd like to import.~~
+ - ~~_**The file to import should be what Civilizer would've exported earlier.**_~~
+ - ~~**[CAUTION!!!]** Unless you make a backup of it, your current data will completely disappear at the time of clicking OK button on the file upload dialog of your browser.~~
+    - ~~If you have made no backup copy of the current data at all, it would be recommended that you make one by exporting the current data somewhere before importing any data.~~
+1. ~~Click the button saying "Refresh Page" to reflect the importing.~~
 
 ### :heavy_check_mark: Offline Data Export/Import
 The above explanations describe how you can import/export your data when Civilizer is running ( online ).  
