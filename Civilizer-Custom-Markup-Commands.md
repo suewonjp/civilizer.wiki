@@ -22,7 +22,8 @@ Text inside [ ] denotes name of the command and the command will apply to any co
      - &#123;&#123;[clr-m] ... &#125;&#125; Magenta color
      - &#123;&#123;[clr-v] ... &#125;&#125; Violet color
      - &#123;&#123;[clr-br] ... &#125;&#125; Brown color
-- **Line Styling Commands**
+
+### :heavy_check_mark: Line Styling Commands
  - **Strike-through**
    - &#123;&#123;[st] ... &#125;&#125;
  - **Underline and Bold**
