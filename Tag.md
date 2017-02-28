@@ -11,4 +11,4 @@ As a rule, any of the following characters SHOULD NOT be used inside a tag name.
 - Double Quotation mark (")
 - Colon (:)
 - Comma (,)
-- Back Slash (\)
+- Back Slash (\\)
