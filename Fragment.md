@@ -9,6 +9,7 @@
 * * *
 ### :heavy_check_mark: Examples of Fragment
 For instance, following things can be Fragments:
+
 - knowledge/expertise for your job
 - temporary memo/notes
 - schedule/plan
@@ -19,6 +20,7 @@ For instance, following things can be Fragments:
 - todo list for your job or life
 - insightful maxims/proverbs/humors
 - and whatever knowledge/information you may want to access later. 
+
 What you are reading right now is a Fragment too.
 
 * * *
@@ -26,7 +28,7 @@ What you are reading right now is a Fragment too.
 - Fragments contain text mostly, but it can contain any format of data current Web technology (and your particular web browser) can deal with such as hyper links, images, videos, audio, etc.
 - You can edit a Fragment in Markdown markup language 
  - Refer to **Civilizer Markdown Syntax** section of the right side bar
-- Also Civilizer has its own [Custom Markup Commands](Custom-Markup-Commands) to provide some unique functionalities  and accomplish some of application-specific needs.
+- Also Civilizer has its own [Custom Markup Commands](Civilizer-Custom-Markup-Commands) to provide some unique functionalities  and accomplish some of application-specific needs.
 
 * * *
 ### :heavy_check_mark: Recommendations in editing and managing a Fragment:
