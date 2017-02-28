@@ -1,7 +1,7 @@
 ### :heavy_check_mark: What is a Fragment?
 **Fragment** is a unit of data Civilizer manages for you.  
 
-> [Notice] The overall concept and idea of Fragment have been borrowed from [Piggydb](http://piggydb.jp/en/d/1#r23 "").   
+> [Notice] The overall concept and idea of Fragment have been borrowed from [Piggydb](http://piggydb.jp/en/ "").   
 
 ![Fragment](http://suewonjp.github.io/civilizer/img/screenshots/wiki/fragment.png)  
 **Figure 1. What a Fragment looks like**
