@@ -14,7 +14,7 @@
   - A _**Tag Editor**_ will appear.
   - Refer to **Editing a Tag** section for operations of Tag Editor.
 
-![Tag Palette](http://suewonjp.github.io/civilizer/img/screenshots/wiki/tag-palette.png)  
+![Tag Palette](img/tag-palette.png)  
 **Figure 1. Tag Palette**
 
 ### :heavy_check_mark: Editing a Tag

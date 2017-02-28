@@ -21,7 +21,7 @@ When the Search Dialog appears, you will find vertically placed tabs sitting on 
   - Just type search phrase you'd like and press Enter or click the submit button below.
   - You can specify more advanced search phrase using [Civilizer Search Operators](Civilizer-Search-Operators). 
 
-![Quick Search Tab](http://suewonjp.github.io/civilizer/img/screenshots/wiki/search-dlg-quick.png)  
+![Quick Search Tab](img/search-dlg-quick.png)  
 **Figure 1. Quick Search Tab**
 - _**Normal Search**_
   - When you click this tab, you'll see more of UI components.
@@ -38,7 +38,7 @@ When the Search Dialog appears, you will find vertically placed tabs sitting on 
         - etc.
   - After completing your search phrase, you can click the submit button below to kick the search.
 
-![Normal Search Tab](http://suewonjp.github.io/civilizer/img/screenshots/wiki/search-dlg-normal.png)  
+![Normal Search Tab](img/search-dlg-normal.png)  
 **Figure 2. Normal Search Tab**
 
 - _**Search History**_ ( Since version 0.9.0.RC2 )
@@ -47,5 +47,5 @@ When the Search Dialog appears, you will find vertically placed tabs sitting on 
  - To kick the search, you need to click the icon on the left (a magnifier icon) or press ENTER while the input box has focus.
    - _**Clicking the submit button at the bottom won't work when using Search History tab**_.
 
-![Search History Tab](http://suewonjp.github.io/civilizer/img/screenshots/wiki/search-dlg-history.png)  
+![Search History Tab](img/search-dlg-history.png)  
 **Figure 1. Search History Tab**

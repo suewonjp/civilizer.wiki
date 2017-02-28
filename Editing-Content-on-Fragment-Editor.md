@@ -1,5 +1,5 @@
 ### :heavy_check_mark: Fragment Editor Toolbar Menu Basics
-![Fragment Editor](http://suewonjp.github.io/civilizer/img/screenshots/wiki/fragment-editor.png)  
+![Fragment Editor](img/fragment-editor.png)  
 **Figure 1. Fragment Editor Layout**
 
 - Toolbar Menus are provided to help users do the following and others:

@@ -5,7 +5,7 @@
 1. Type your login password and press ENTER.
 1. Download the file by clicking the download button.
 
-![User Menu](http://suewonjp.github.io/civilizer/img/screenshots/wiki/user-menu.png)  
+![User Menu](img/user-menu.png)  
 **Figure 1. User Menu**
 
 ### :heavy_check_mark: ~~Importing Data when Civilizer is online~~ (_DEPRECATED & REMOVED_)

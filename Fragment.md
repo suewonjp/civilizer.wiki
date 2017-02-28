@@ -3,7 +3,7 @@
 
 > [Notice] The overall concept and idea of Fragment have been borrowed from [Piggydb](http://piggydb.jp/en/ "").   
 
-![Fragment](http://suewonjp.github.io/civilizer/img/screenshots/wiki/fragment.png)  
+![Fragment](img/fragment.png)  
 **Figure 1. What a Fragment looks like**
 
 * * *

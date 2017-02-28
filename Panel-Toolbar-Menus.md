@@ -1,7 +1,7 @@
 Each of [Panels](Panels) has its own **Panel Toolbar**.  
 This toolbar will be always visible unless the owner Panel gets toggled off. ( [NOTE] Later versions of Civilizer hide the toolbar, but bring your cursor to the bottom of the panel will make it appear )
 
-![Panel Toolbar](http://suewonjp.github.io/civilizer/img/screenshots/wiki/panel-toolbar.png)  
+![Panel Toolbar](img/panel-toolbar.png)  
 **Figure 1. Panel Toolbar**
 
 Each of menus is as follows:  (From left to right)
@@ -25,7 +25,7 @@ Each of menus is as follows:  (From left to right)
 - **Sort Button** 
  - Opens Sort Options Dialog
 
-![Sort Options Dialog](http://suewonjp.github.io/civilizer/img/screenshots/wiki/sort-dlg.png)  
+![Sort Options Dialog](img/sort-dlg.png)  
 **Figure 2. Sort Options Dialog**
 
 - **Fragment Scale Slider**
