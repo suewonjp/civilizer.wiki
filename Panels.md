@@ -13,7 +13,10 @@ Civilizer has a maximum of 3 Panels (it shows only one by default).
 > 1. On Panel 1, you can view other related Fragments for a reference purpose.
 > 1. On Panel 2, you can view results from another related search phrase.
 
-Clicking each Panel Toggle Button on the header will toggle each Panel.
+Clicking each Panel Toggle Button on the **header** will toggle each Panel.
+
+![Panel Toggle Buttons](img/panel-toggle-buttons.png)  
+**Figure 1. Panel Toggle Buttons**
 
 Also each Panel has its Panel Toolbar which is always visible at the bottom of it. You can quickly access functionalities related to the Panel via the toolbar menus.
 
