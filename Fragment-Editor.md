@@ -13,7 +13,7 @@ Those buttons are visible all the time.
 ### :heavy_check_mark:  The editor consists of the following user interface components (in a top to bottom order)
 
 ![Fragment Editor](img/fragment-editor.png)  
-**Figure 1. Fragment Editor Layout**
+**Figure 1. Fragment Editor**
 
 1. Input for a Fragment Title
 1. Input for Tag names

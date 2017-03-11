@@ -1,13 +1,17 @@
 ### :heavy_check_mark: Uploading a File
-1. Right click anywhere on the empty space in File Box ( located on the right side bar ).
+1. Right click anywhere on the empty space in [File Box](File-Box) to invoke the context menu.
 1. Click _**Upload File**_ from the context menu.
 1. The **Upload Dialog** will appear.
 1. Select the destination folder where your file will be placed in File Box.
+  - When the destination folder is selected, its font color will become cyan like the figure below
 1. Click _**Choose**_ button.
  - This will bring up the file upload dialog of your browser.
  - Choose the file you'd like to upload and confirm it.
  - Then **OK** button will appear at the bottom with some _shake animation_.
 1. Click the OK button.
+
+![file upload dialog](img/file-upload-dialog.png)  
+**Figure 1. File Upload Dialog**
 
 ### :heavy_check_mark: Inserting a link to a File into a Fragment
 This operation can be performed with a simple **Drag & Drop**.
@@ -31,9 +35,9 @@ This operation can be performed with a simple **Drag & Drop**.
 
 ### :heavy_check_mark: Moving a File/Folder
 1. Right click on the file/folder you'd like to move.
-1. A Move Dialog appears.
+1. A Move Dialog will appear. (Its appearance is similar to the File Upload Dialog)
 1. Select the destination folder.
-  - When moving a folder, You can't move it to certain destinations in a logical sense.
+  - When moving a folder, You can't move it to certain destinations:
     - Such as to a folder which is the moving folder's sub folder. 
     - In such cases, a warning message will appear and you won't be able to proceed.
   - When moving a folder, all of its sub folders and files will be moved.

@@ -24,24 +24,27 @@ The pop-up window is sticky so it will appear even when you scroll the page up a
 
 * * *
 ### :heavy_check_mark: Trashing a Fragment
-When you trash a Fragment, the Fragment will be sent to the Trashcan.  
+When you trash a Fragment, the Fragment will be sent to the Trash Can.  
 Trashed Fragments still exist on the database so you can simply restore it later if you want to.  
 
 1. Right Click on the header of the Fragment you'd like to trash.
 1. Click _**Trash**_.
 
-### :heavy_check_mark: Deleting a Fragment
-You can delete a Fragment already trashed into the Trashcan.  
-Deleting a Fragment means it will disappear from the database permanently.
-You need to go to the Trashcan prior to performing this operation.  
+![Context-menu-for-fragment](img/fragment-context-menu.png)  
+**Figure 1. Trashing a Fragment**
 
-1. Go to the Trashcan.
+### :heavy_check_mark: Deleting a Fragment
+You can delete a Fragment already trashed into the Trash Can.  
+Deleting a Fragment means it will disappear from the database permanently.
+You need to go to the Trash Can prior to performing this operation.  
+
+1. Go to the Trash Can.
   - Click the trash icon on _**Tag Palette**_ on your right side.
 1. Right Click on the header of Fragment you'd like to delete.
 1. Click _**Delete**_.
 
-### :heavy_check_mark: Restoring Fragments from the Trashcan
-1. Go to the Trashcan
+### :heavy_check_mark: Restoring Fragments from the Trash Can
+1. Go to the Trash Can
   - Click the trash icon on _**Tag Palette**_ on your right side.
 1. Right Click on the header of Fragment you'd like to restore.
 1. Click _**Restore**_
@@ -68,6 +71,7 @@ You can bookmark a Fragment that you think you access relatively more frequently
 ### :heavy_check_mark: Selecting a Fragment
 You can select Fragments by checking the checkbox which is the leftmost component on each Fragment's header.  
 ( Since 0.9.0.RC6, you can select them by dragging and dropping a Fragment header into the Selection Box. ) 
+
 - By selecting a Fragment, it will appear on the Selection Box on your right side.
 - By unchecking the checkbox, the Fragment will disappear from the Selection Box.
  - Alternatively, you can make all selected Fragments disappear from the Selection Box at once:
@@ -75,6 +79,7 @@ You can select Fragments by checking the checkbox which is the leftmost componen
     1. Click _**Unselect All**_ from the context menu.
 
 You can perform a few operations for multiple selected Fragments by right clicking anywhere on the empty area in the Selection Box:
+
 - Trashing selected Fragments at once.
 - Relating selected Fragments with one another.
 - Accessing selected Fragments like you can do with Bookmarks.

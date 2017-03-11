@@ -1,5 +1,4 @@
 **Civilizer Search Operators** have been implemented to help users tune their search phrases so that they can get more fine-grained search results.
-This kind of concept already has been out there for a long time such as [Google Search Operators](http://www.googleguide.com/advanced_operators_reference.html ""). 
 
 For instance, the 1st search phrase will likely match more Fragments ( thus, inefficient ) than the 2nd search phrase.    
 
@@ -7,15 +6,15 @@ For instance, the 1st search phrase will likely match more Fragments ( thus, ine
 1. "big data"/c tag:databases
   - Just don't care about the meaning of this search phrase for now.
 
-**More Fragments of the search results usually mean less efficiency and mostly it would take more time until you reach exact information you would've targeted.**  
-Using the search operators usually will filter out irrelevant Fragments from your result so your search will be more efficient.
+**More Fragments of the search results usually mean it would take more time until you reach exact information you would've targeted.**  
+By using the Civilizer Search Operators you can filter out irrelevant Fragments from your results so your search will be more efficient.
 
-There are two types of operator : _Category Operators_ and _Flag Operators_:
+There are two types of operators : _Category Operators_ and _Flag Operators_:
 
 * * *
 
 ### :heavy_check_mark: Category Operators
-These operators make your search keywords match only a specific category (content, title, tag, etc.) of Fragments.  
+These operators make your search keywords target one or more specific categories (content, title, tag, etc.) of Fragments.  
 You can always combine two or more of these operators.
 
 - :
@@ -59,11 +58,11 @@ You can always combine two or more of these operators.
 >
 > **[ Search considering Tag Hierarchy ]**  
 > **By default, tag keywords won't consider their hierarchies.**  
-> But targeting Fragments tagged by a specific tag or any of its descendants is possible using a '/h' flag operator. (See below)  
+> But you can target Fragments tagged with a specific tag or any of its descendants by attaching a '/h' Flag Operator. (See below)
 
 * * *
 ### :heavy_check_mark: Flag Operators
-These operators may be appended to the tail of a word (with slash) and let you control specific match requirements for that word.  
+You can append these operators to the tail of a word (with slash) and control match requirements for that word.
 
 - /c
   - Case Sensitive;
@@ -82,21 +81,22 @@ These operators may be appended to the tail of a word (with slash) and let you c
   - ex) **https?/r** will match **http or https or https:// NOT ftp**
 - /-
   - Inverse; 
-  - will return results not matching the pattern.
+  - Will return results not matching the pattern.
   - ex) **android/-** will match **any word not containing android** 
 - /h
   - Considering Tag Hierarchy;
-  - will work only with Tag Category Operators ( such as **:tag** or **:anytag** ).
-  - will match each descendant of the tag as well as the tag itself.
+  - Will work only with Tag Category Operators ( **:tag** or **:anytag** ).
+  - Will match each descendant of the tag as well as the tag itself.
   - ex) **tag:business/h** will match any **Fragment associated with a tag 'business' or any of its descendant tags**
 
 > - You can always combine two or more of these operators.    
->    - ex) **Down/bc** will match **Download** or **Downside** ( WON'T match download either UpsideDown )
+>    - ex) **Down/bc** will match **Download** or **Downside** ( WON'T match _download_ either _UpsideDown_ )
 > - /b, /e, /w operators are supposed to be used with words consisting of **alphanumeric** characters and **underscore**( _ ) only.
->   - Do not use any of these operators when your search word contains non-alphanumeric characters (such as (,),#,$,@, etc. --- except an underscore)
+>   - Do not use any of these operators when your search word contains non-alphanumeric characters except underscore ( ~{}()#$@,%-+ and others )
 
 * * *
 The above example of search phrase _**"big data"/c tag:databases**_ will match Fragments that satisfy the following conditions at the same time:   
+
 - Fragments whose content or title contains one or more words of **big data**:
   - Case MATTERS because of the /c Flag Operator
   - The search will match the exact phrase **big data** ( 'big' and space and 'data' ) due to the **double quotation marks**.  

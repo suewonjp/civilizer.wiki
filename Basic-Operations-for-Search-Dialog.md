@@ -2,8 +2,8 @@
 - You can **separate** multiple Search keywords with one or more **spaces**.
 - If you have a search phrase with some spaces in it and you want Civilizer to treat it as one single search phrase, surround the phrase with **double quotation marks (")**.
   - For instance, if you type **big data**, the search result may match both of the following.
-    1. What you have is a **big** chunk of useless **data**. 
-    1. **Big data** will improve our society.
+      1. What you have is a **big** chunk of useless **data**. 
+      1. **Big data** will improve our society.
   - On the other hand, if you type **"big data"**, the search result will match only the 2nd.
   - _**Note that using single quotation marks (') won't work.**_
 - By default, when you type **multiple search keywords**, Civilizer finds you Fragments that **match all of the words**. 
@@ -13,7 +13,7 @@
 
 * * *
 ### :heavy_check_mark: Types of Search 
-Search buttons are located on the page header or [panel toolbars](panel-toolbar-menues), but pressing the shortcut **Control + Shift + Space** will show you the Search Dialog most quickly.  
+Search buttons are located on the page header or [panel toolbars](Panel-Toolbar-Menus), but pressing the shortcut **Control + Shift + Space** will show you the Search Dialog most quickly.  
 When the Search Dialog appears, you will find vertically placed tabs sitting on the dialog.
 
 - _**Quick Search (Default)**_
@@ -23,6 +23,7 @@ When the Search Dialog appears, you will find vertically placed tabs sitting on 
 
 ![Quick Search Tab](img/search-dlg-quick.png)  
 **Figure 1. Quick Search Tab**
+
 - _**Normal Search**_
   - When you click this tab, you'll see more of UI components.
   - You can type specific search phrase for each specific category.

@@ -24,21 +24,28 @@
   - You can rename the tag by clicking the tag name at the top.
   - You can change the hierarchy of the tag.
     - There are two panels in the middle denoting parent tags on the left and child tags on the right.
-    - By clicking '**+**', a listbox of selectable tags will appear.
+    - By clicking '**+**', a list box of selectable tags will appear.
     - You can insert a new parent or child by:
-      1. Selecting a tag from the listbox.
+      1. Selecting a tag from the list box.
       1. Then, click the button with a check mark on it.
-      1. When you have too many tags to select from, just type a portion of the name in the input box to filter out to a few, which will be easier to pick from.
+      1. When you have too many tags to select from, just type a portion of the name in the input box to reduce the number of candidates.
+
+
+![tag editor](img/tag-editor.png)  
+**Figure 2. Tag Editor**
 
 ### :heavy_check_mark: Searching an existing Tag  (Since version 0.9.0.RC3)
 1. Type a tag name in the input box on Tag Palette.
-    - The input box is located on the right side of the trashcan icon.
+    - The input box is located on the right side of the Trash Can icon.
 1. No full name is necessary. Just a couple of initial spellings (case insensitive) for the name will bring up autocomplete UI.
 1. Choose what you look for from the list by pressing ENTER key or mouse click.
-    - The tag button you look for will appear just below the trashcan icon.
+    - The tag button you look for will appear just below the Trash Can icon.
         - You can right click on the tag button for more operations.
     - You can bring up all the Fragments for the tag by pressing ENTER key from the input box.
     - You can clear the tag name from the input box by pressing ESC key.
+
+![searching tag](img/searching-tag.png)  
+**Figure 3. Searching an existing tag**
 
 ### :heavy_check_mark: Trashing a Tag
 1. Right click on the tag you'd like to edit.
@@ -60,6 +67,8 @@
         - the tag named "civilizer" has 22 Fragments associated with it.
         - However, it has 27 Fragments when all of its descendant tags are considered.
 
+![tag info dialog](img/tag-info-dialog.png)  
+**Figure 4. Tag Info Dialog**
 
 * * *
 > [Tip] You can also perform the above operations for tag icons located in other areas such as Fragment headers.
