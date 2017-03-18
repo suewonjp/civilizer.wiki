@@ -51,8 +51,8 @@ Shell scripts are provided to build all the binaries/resources and package them 
 - Windows Users:
   - Run `tools/build/build-all.bat` from the command line.
   - Alternatively,  
-    1. install [Babun](http://babun.github.io)
-        - It is a shell application running on top of [Cygwin](https://cygwin.com). (Strongly recommended)
-    1. Run `tools/build/build-all.sh` from the command line window powered by Babun.
+      1. install [Babun](http://babun.github.io)
+          - It is a shell application running on top of [Cygwin](https://cygwin.com). (Strongly recommended)
+      1. Run `tools/build/build-all.sh` from the command line window powered by Babun.
 - Other OS Users:
     - Run `tools/build/build-all.sh` from the command line.

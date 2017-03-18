@@ -41,20 +41,20 @@ Text inside [ ] denotes name of the command and the command will apply to any co
   - &#123;&#123;[tag] Tag-ID ... &#125;&#125;
   - Manually typing this command doesn't make sense.
   - You should use a dedicated **Drag & Drop** functionality to insert the command.
-    - Refer to the section of _**A Link to a Tag**_ in [Editing Content On Fragment Editor](Editing-Content-On-Fragment-Editor)
+     - Refer to the section of _**A Link to a Tag**_ in [Editing Content On Fragment Editor](Editing-Content-On-Fragment-Editor)
 - **Link to a File**
   - &#123;&#123;[file] File-ID ... &#125;&#125;
   - Manually typing this command doesn't make sense.
   - You should use a dedicated **Drag & Drop** functionality to insert the command.
-    - Refer to the section of **Inserting a link to a File into a Fragment** on [Basic Operations For File Box](Basic-Operations-for-File-Box).
+     - Refer to the section of **Inserting a link to a File into a Fragment** on [Basic Operations For File Box](Basic-Operations-for-File-Box).
 
 ### :heavy_check_mark: Embedding Commands
 - &#123;&#123;[frgm-embed] Fragment-ID ... &#125;&#125;
   - This command embeds the content of the Fragment denoted by the ID.
   - Currently, no UI is provided for the command.
-    - You need to manually type this command if you want to use it. `e.g) {{[frgm-embed] 1234 My Awesome Fragment! }}` 
+     - You need to manually type this command if you want to use it. `e.g) {{[frgm-embed] 1234 My Awesome Fragment! }}` 
   - **Don't embed a Fragment into the same Fragment (recursively)!!!** 
-    - The resulting behavior is undefined but possibly will crash your browser or make it not responding.
+     - The resulting behavior is undefined but possibly will crash your browser or make it not responding.
 
 ### :heavy_check_mark: Inline HTML Commands
 - Markdown basically accepts any HTML tags, however, Civilizer is blocking this feature for security reasons.
@@ -63,6 +63,7 @@ Text inside [ ] denotes name of the command and the command will apply to any co
   - For inserting **block element (such as `<div>`)** HTMLs (triple curly braces) : &#123;&#123;&#123;[html] ... HTML ... &#125;&#125;&#125;
 - Alternatively, select your target HTML code and click the corresponding toolbar menu in the Fragment Editor.
 
+> **NOTE**  
 > Sometimes ill-formed HTML code (such as with inconsistent opening and closing tags) might get your browser render very ugly page layout (or nothing at all) so please, be careful.  
 > When you copy and paste some external source's HTML code inside Inline HTML Commands, review the HTML very carefully and  **remove any Javascript code from the HTML**.   
 > Also note that Civilizer will silently ignore any of the following HTML tags even they are placed inside Inline HTML Commands.  

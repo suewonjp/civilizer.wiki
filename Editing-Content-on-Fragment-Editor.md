@@ -29,9 +29,8 @@
   - By Colorizing some of your text, you can make it more distinguishable than just styling it with bold or italic.
   - Drop down menus for colorizing can appear by hovering on the toolbar menu located on the far right. ( an icon of a small triangle )
   - First select the text ( or multiple lines ) you want to colorize, and then click one of the colorizing menus.
-  - No shortcut keys are associated with the colorizing menus.
+  - Currently, no shortcut keys are associated with the colorizing menus.
   - This function is provided via one of [Civilizer Custom Markup commands](Civilizer-Custom-Markup-commands).
-    - Markdown doesn't provide any native syntax for colorizing text.
 
 ![Colorizing menu](img/colorizing-menu.png)  
 **Figure 2. Text Colorizing Menu**
@@ -55,8 +54,8 @@
   - Full qualified URLs will become clickable automatically.
     - Any text starting with `http://` or `https://` will be recognized as a link to a web page and it will be clickable when it is rendered to HTML.
      - To prevent a specific URL from being clickable, do either of the following:
-       - Wrap the URL text with Markdown literal syntax - wrap it with backticks (`` `...` ``). 
-       - Or select the URL text and click the toolbar menu of **"Code"** (a book icon)
+        - Wrap the URL text with backticks (`` ` ``). 
+        - Or select the URL text and click the toolbar menu of **"Code"** (a book icon)
   - Any link to the following image types will be rendered as the image itself automatically.
      - _**PNG, JPG, GIF, BMP, ICO**_
      - The image type will be identified by the file extension.

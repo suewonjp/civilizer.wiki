@@ -1,4 +1,4 @@
-### :heavy_check_mark: Exporting Data when Civilizer is online
+### :heavy_check_mark: Exporting Data when Civilizer is running
 1. Click on the _**man**_ icon at the top-right corner. (See the figure below)
 1. The User Menu will appear.
 1. Click **Export Data**. 
@@ -23,8 +23,11 @@
 1. ~~Click the button saying "Refresh Page" to reflect the importing.~~
 
 ### :heavy_check_mark: Offline Data Export/Import
-The above explanations describe how you can import/export your data when Civilizer is running ( online ).  
-Alternatively, you can import/export data while Civilizer is NOT running ( offline ).  
+You can import/export data while Civilizer is NOT running.  
+
+> **NOTE**
+> As a limitation, you need to stop Civilizer to import data!
+
 You will find the following script files at the root of your Civilizer installation package. By executing one of the script files from the command line, you can import/export data.
 
 - [export-data.bat](https://github.com/suewonjp/civilizer/blob/master/tools/data-management/export-data.bat), [import-data.bat](https://github.com/suewonjp/civilizer/blob/master/tools/data-management/import-data.bat)
@@ -43,8 +46,8 @@ You will find the following script files at the root of your Civilizer installat
 >        - This will import data from the predefined location.
 >   - Alternatively, run `import-data.sh -from path/to/location` or `import-data.bat -from c:\path\to\location` (on Windows) to specify where to import the data from.
 
-### :heavy_check_mark: Exporting Data to .CSV File
-You can use [cvzdata2csv.sh](https://github.com/suewonjp/civilizer/blob/master/tools/data-management/cvzdata2csv.sh) to export data into .CSV files. (Since 0.9.0.RC6) 
+### :heavy_check_mark: Exporting Data to .CSV File (Since 0.9.0.RC6)
+You can use [cvzdata2csv.sh](https://github.com/suewonjp/civilizer/blob/master/tools/data-management/cvzdata2csv.sh) to export data into .CSV files.
 
 > For now, this functionality is provided as a Bash script, which means it may be inconvenient for Windows users. (Sorry...)  
 > Windows users can use this script using Cygwin ([Babun](http://babun.github.io/) is recommended) or Windows 10 Bash or Git for Windows.  
