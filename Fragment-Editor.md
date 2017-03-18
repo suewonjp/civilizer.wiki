@@ -17,16 +17,16 @@ Those buttons are visible all the time.
 
 1. Input for a Fragment Title
 1. Input for Tag names
- - _**Multiple Tag names should be comma-separated.**_
- - This input widget has **autocomplete** capability so as you type a portion of an existing Tag name, it will present you one or multiple suggestions.
+    - _**Multiple Tag names should be comma-separated.**_
+    - This input widget has **autocomplete** capability so as you type a portion of an existing Tag name, it will present you one or multiple suggestions.
 1. Toolbar to assist you in inserting Markdown commands or Civilizer Custom Markup commands.
 1. Textarea for your main content
 1. Buttons
-  1. **Preview** button
-    - It allows you to preview the HTML output from your content prior to saving it.
-    - Frequent preview is recommended.
-  1. **Save** button
-    - It saves the Fragment into the database.
+     1. **Preview** button
+        - It allows you to preview the HTML output from your content prior to saving it.
+        - Frequent preview is recommended.
+     1. **Save** button
+        - It saves the Fragment into the database.
 
 ### :heavy_check_mark: Extra features
 - You can drag around the editor by grabbing either of:
