@@ -28,22 +28,22 @@ Alternatively, you can import/export data while Civilizer is NOT running ( offli
 You will find the following script files at the root of your Civilizer installation package. By executing one of the script files from the command line, you can import/export data.
 
 - [export-data.bat](https://github.com/suewonjp/civilizer/blob/master/tools/data-management/export-data.bat), [import-data.bat](https://github.com/suewonjp/civilizer/blob/master/tools/data-management/import-data.bat)
- - Batch script files for Windows users
+  - Batch script files for Windows users
 - [export-data.sh](https://github.com/suewonjp/civilizer/blob/master/tools/data-management/export-data.sh), [import-data.sh](https://github.com/suewonjp/civilizer/blob/master/tools/data-management/import-data.sh)
- - Shell script files for Other OS users
+  - Shell script files for Other OS users
 
 > - Use -h option to see the help message.
->  - e.g)  `export-data.sh -h`
+>   - e.g)  `export-data.sh -h`
 > - Exporting data:
->  - Run `export-data.sh` or `export-data.bat` (on Windows) without providing any option.
+>   - Run `export-data.sh` or `export-data.bat` (on Windows) without providing any option.
 >        - This will export your current data to the predefined location.
->  - Alternatively, run `export-data.sh -to path/to/location` or `export-data.bat -to c:\path\to\location` (on Windows) to specify where to export the data.
+>   - Alternatively, run `export-data.sh -to path/to/location` or `export-data.bat -to c:\path\to\location` (on Windows) to specify where to export the data.
 > - Importing data:
->  - Run `import-data.sh` or `import-data.bat` (on Windows) without providing any option.
+>   - Run `import-data.sh` or `import-data.bat` (on Windows) without providing any option.
 >        - This will import data from the predefined location.
->  - Alternatively, run `import-data.sh -from path/to/location` or `import-data.bat -from c:\path\to\location` (on Windows) to specify where to import the data from.
+>   - Alternatively, run `import-data.sh -from path/to/location` or `import-data.bat -from c:\path\to\location` (on Windows) to specify where to import the data from.
 
-### :heavy_check_mark: Export Data to .CSV File
+### :heavy_check_mark: Exporting Data to .CSV File
 You can use [cvzdata2csv.sh](https://github.com/suewonjp/civilizer/blob/master/tools/data-management/cvzdata2csv.sh) to export data into .CSV files. (Since 0.9.0.RC6) 
 
 > For now, this functionality is provided as a Bash script, which means it may be inconvenient for Windows users. (Sorry...)  
@@ -72,9 +72,9 @@ You can use [cvzdata2csv.sh](https://github.com/suewonjp/civilizer/blob/master/t
 For now, this script requires you to explicitly specify name of DB tables to export; Most of the time, DB tables you likely have interest in are the following;
 
 * FRAGMENT
- * This table represents [Fragment](fragment) data
+  * This table represents [Fragment](fragment) data
 * TAG
- * This table represents [Tag](tag) data
+  * This table represents [Tag](tag) data
 * FILE
- * This table represents items in [File Box](file-box)
+  * This table represents items in [File Box](file-box)
  
