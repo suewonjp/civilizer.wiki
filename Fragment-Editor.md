@@ -5,8 +5,8 @@ Click a button with a plus (+) symbol at the upper-left corner or bottom-left co
 Those buttons are visible all the time.
 
 ### :heavy_check_mark:  Trigger the Fragment Editor for an existing Fragment
-1. Right click on the header of each Fragment.  
-   - The header has a message such as <span style="color:blue"> Right Click for Menu</span> on it.  
+1. Right-click on the header of each Fragment.  
+   - The header has a message such as <span style="color:blue"> Right-click for Menu</span> on it.  
 1. It will show you a context menu.  
 1. Then click _**Edit**_.  
 

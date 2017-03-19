@@ -1,5 +1,5 @@
 ### :heavy_check_mark: Uploading a File
-1. Right click anywhere on the empty space in [File Box](File-Box) to invoke the context menu.
+1. Right-click anywhere on the empty space in [File Box](File-Box) to invoke the context menu.
 1. Click _**Upload File**_ from the context menu.
 1. The **Upload Dialog** will appear.
 1. Select the destination folder where your file will be placed in File Box.
@@ -31,13 +31,13 @@ This operation can be performed with a simple **Drag & Drop**.
 * * *
 
 ### :heavy_check_mark: Renaming a File/Folder
-1. Right click on the file/folder you'd like to rename.
+1. Right-click on the file/folder you'd like to rename.
 1. A dialog appears.
 1. Rename it.
 1. Click OK.
 
 ### :heavy_check_mark: Moving a File/Folder
-1. Right click on the file/folder you'd like to move.
+1. Right-click on the file/folder you'd like to move.
 1. A Move Dialog will appear. (Its appearance is similar to the File Upload Dialog)
 1. Select the destination folder.
     - When moving a folder, You can't move it to certain destinations:
@@ -47,11 +47,11 @@ This operation can be performed with a simple **Drag & Drop**.
 1. Click OK.
 
 ### :heavy_check_mark: Deleting a File/Folder
-1. Right click on the file/folder you'd like to delete.
+1. Right-click on the file/folder you'd like to delete.
 1. Click OK on the confirm dialog.
 
 ### :heavy_check_mark: File Info (Since 0.9.0.RC4)
-1. Right click on the file/folder you'd like to check out.
+1. Right-click on the file/folder you'd like to check out.
 1. This will bring up the information window for the file/folder.
     - You have a path to the file/folder at the top.
         - If the target is a file, the path is clickable.

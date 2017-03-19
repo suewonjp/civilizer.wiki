@@ -18,7 +18,7 @@
 **Figure 1. Tag Palette**
 
 ### :heavy_check_mark: Editing a Tag
-1. Right click on the tag you'd like to edit.
+1. Right-click on the tag you'd like to edit.
 1. Click _**Edit**_.
 1. A _**Tag Editor**_ will appear.
   - You can rename the tag by clicking the tag name at the top.
@@ -40,7 +40,7 @@
 1. No full name is necessary. Just a couple of initial spellings (case insensitive) for the name will bring up autocomplete UI.
 1. Choose what you look for from the list by pressing ENTER key or mouse click.
     - The tag button you look for will appear just below the Trash Can icon.
-        - You can right click on the tag button for more operations.
+        - You can right-click on the tag button for more operations.
     - You can bring up all the Fragments for the tag by pressing ENTER key from the input box.
     - You can clear the tag name from the input box by pressing ESC key.
 
@@ -48,7 +48,7 @@
 **Figure 3. Searching an existing tag**
 
 ### :heavy_check_mark: Trashing a Tag
-1. Right click on the tag you'd like to edit.
+1. Right-click on the tag you'd like to edit.
 1. Click _**Trash**_.
 1. Click OK button on the confirm dialog
     - If the tag contains one or more Fragments, the Fragments will be trashed too.
@@ -56,7 +56,7 @@
     - If the tag contains no Fragment, the tag will disappear from the storage.
 
 ### :heavy_check_mark: Tag Information (Since version 0.9.0.RC4)
-1. Right click on the tag you'd like to check out.
+1. Right-click on the tag you'd like to check out.
 1. Click _**Info**_.
      - This will bring up **Tag Info dialog**.
 1.  The Tag Info dialog looks similar to the Tag Editor, but you can't edit anything.
