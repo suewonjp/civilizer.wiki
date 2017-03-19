@@ -14,7 +14,7 @@ Markdown provides backslash escapes for the following characters:
     !   exclamation mark
 
 For example, `# Big Greeting` will be rendered as a big header by the Markdown rule.  
-However, when you want the leading hash mark to be displayed as it is, precede a backslash like so:
+However, when you want to literally display the leading hash mark, prepend a backslash like so:
 
      \# Big Greeting
 

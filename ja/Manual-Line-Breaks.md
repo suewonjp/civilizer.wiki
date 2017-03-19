@@ -1,5 +1,5 @@
 _**End a line with two or more spaces to break lines manually:**_  
-_**( :black_small_square: denotes a space character for the below examples )**_
+_**( :black_small_square: denotes a space character for the examples below )**_
 
 
 This line has two spaces at the end,:black_small_square::black_small_square:  
@@ -25,10 +25,10 @@ it won't break at all.
 >       
 > `######` This line is followed by a blank line :black_small_square::black_small_square:  
 > `&nbsp;`:black_small_square::black_small_square:  
-> `######` Notice the above blank line!  
+> `######` Notice the blank line above!  
 >           
 > * * *  
 > ### 👓 Output:
 > ###### This line is followed by a blank line
 > &nbsp;    
-> ###### Notice the above blank line!  
+> ###### Notice the blank line above!  

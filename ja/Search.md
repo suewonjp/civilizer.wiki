@@ -1,7 +1,10 @@
 Civilizer has a focus on implementing efficient and user-friendly search capability.
 
-Just click an search icon on the header (or Panel Toolbar at the bottom of the screen ).  
-A **Search Dialog** will show up.
+Just click an search icon on the Page Header or [Panel Toolbar](Panel-Toolbar-Menus) at the bottom of the screen. (Or simply press **Control + Shift + Space**)  
+A **Search Dialog** will show up. (See the figure below)
+
+![Search Dialog](img/search-dlg-quick.png)  
+**Figure 1. Search Dialog**
 
 Each icon is connected to each different Panel so the search result will be shown at each corresponding Panel. ( But the destination panel can be changed even when the dialog is running )  
 That means you can do the maximum of 3 different searches simultaneously without jumping across different pages.
