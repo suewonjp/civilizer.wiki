@@ -11,7 +11,7 @@ That means you can do the maximum of 3 different searches simultaneously without
 
 You can just type any search phrase to match Fragments and that's it.  
 Or sometimes you may want to perform a more fine-grained search and that is also possible.  
-See Basic Operations for Search Dialog
+See [Basic Operations for Search Dialog](Basic-Operations-for-Search-Dialog)
 
 > [_**Tip**_]  
 > Pressing the shortcut _**Control + Shift + Space**_ will show you Search Dialog from anywhere on the page.  
