@@ -19,6 +19,7 @@ You can always combine two or more of these operators.
 
 - :
   - Will match all of words for Fragment contents and titles.
+  - When no Category Operator is specified, this operator will be used implicitly.
   - ex)`: big data` will match Fragments whose content or title contains phrases such as `data is big`, `big data`, `Big data`, etc.
 - any:
   - Will match any of words for Fragment contents and titles.
