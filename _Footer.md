@@ -6,3 +6,5 @@
 - [civilizer tutorial video](https://www.youtube.com/watch?v=0omObKmJd4E&feature=youtu.be)
 - [civilizer wiki and online docummentations](https://github.com/suewonjp/civilizer/wiki)
 - [feature request & bug report & other issues](https://github.com/suewonjp/civilizer/issues)
+- [シビライザー日本語版Githubページ](https://github.com/suewonjp/civilizer-jpdoc)
+- [シビライザー日本語版ドキュメント](https://github.com/suewonjp/civilizer-jpdoc/wiki)
