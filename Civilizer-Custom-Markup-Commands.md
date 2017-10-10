@@ -49,10 +49,10 @@ Text inside [ ] denotes name of the command and the command will apply to any co
      - Refer to the section of **Inserting a link to a File into a Fragment** on [Basic Operations For File Box](Basic-Operations-for-File-Box).
 
 ### :heavy_check_mark: Embedding Commands
-- &#123;&#123;[frgm-embed] Fragment-ID ... &#125;&#125;
+- &#123;&#123;[frgm-embed]Fragment-ID&#125;&#125;
   - This command embeds the content of the Fragment denoted by the ID.
   - Currently, no UI is provided for the command.
-     - You need to manually type this command if you want to use it. `e.g) {{[frgm-embed] 1234 My Awesome Fragment! }}` 
+     - You need to manually type this command if you want to use it. `e.g) {{[frgm-embed]1234}}` 
   - **Don't embed a Fragment into the same Fragment (recursively)!!!** 
      - The resulting behavior is undefined but possibly will crash your browser or make it not responding.
 
